@@ -6,7 +6,7 @@
         "dependencies": [
             {
                 "repo_url": "https://github.com/Chiv2-Community/Unchained-Mods",
-                "version": "0.1.0"
+                "version": ">=0.1.0"
             }
         ],
         "description": "Libraries, gamemodes and actors for Chivalry 2 Modding",
@@ -15,15 +15,2790 @@
         "mod_dependencies": [
             {
                 "repo_url": "https://github.com/Chiv2-Community/Unchained-Mods",
-                "version": "0.1.0"
+                "version": ">=0.1.0"
             }
         ],
         "name": "NihiCore",
         "plugin_dependencies": [],
         "repo_url": "https://github.com/Knutschbert/NihiCore",
-        "version": "0.1.0"
+        "version": "0.1.1"
     },
     "releases": [
+        {
+            "hash": "41cdc600d836b8911055385fe5b42d91f2d2560d0182a5993ba3b782000674204a440f3b73a6ba78574e65724b678a949196f6406b056644dc9dd9ce4e164290",
+            "info": {
+                "authors": [
+                    "Knutschbert"
+                ],
+                "dependencies": [
+                    {
+                        "repo_url": "https://github.com/Chiv2-Community/Unchained-Mods",
+                        "version": ">=0.1.0"
+                    }
+                ],
+                "description": "Libraries, gamemodes and actors for Chivalry 2 Modding",
+                "icon_url": null,
+                "image_urls": [],
+                "mod_dependencies": [
+                    {
+                        "repo_url": "https://github.com/Chiv2-Community/Unchained-Mods",
+                        "version": ">=0.1.0"
+                    }
+                ],
+                "name": "NihiCore",
+                "plugin_dependencies": [],
+                "repo_url": "https://github.com/Knutschbert/NihiCore",
+                "version": "0.1.1"
+            },
+            "manifest": {
+                "arbitrary": [
+                    {
+                        "class_path": null,
+                        "hash": "4974c38da6976ab33ac574b2f23f0b6fa142f617c7f0a2937159150cdf9caf270091fe020aa5f62b04694113d0af87e1f0abc0239235dbd4993ac038973cf3ae",
+                        "mod_name": null,
+                        "object_class": "A_EnterCombatWith",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Actions/A_CTF_Defend.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "e2dc21c94955f4896abd148336a780d8ce3c25808fb2ed8c88e23cc1df27b9a9a79c46c7a2bd976c119ff8df8cd37f89db180f182923e1aa9b7aa2302f0bfb13",
+                        "mod_name": null,
+                        "object_class": "A_CTF_MoveToFixed_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Actions/A_CTF_Escort.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "27e390926f6d8922c8fe8ec91332b7df5bb9cbc06e76511f233753fece63b0f2f1e3aa85d625bb0e230fb6ab76fbcd235a91805c23bdde28f7a59172b7388b15",
+                        "mod_name": null,
+                        "object_class": "A_Moveto_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Actions/A_CTF_Intercept.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "69bda084b0d3337e5cd98a59d351a3e0d18282a75006083f4a5adc44bfbcd0678f1930fa27d2dde20a7bcb0d3f723e1bf9643836680578ea9c72a217fbb1187f",
+                        "mod_name": null,
+                        "object_class": "A_EnterCombatWith",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Actions/A_CTF_InterceptCharge.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "0f4e774d76a0a9d7a11df48afc4047debb923281154907d55e54483f470d8e30ac3e0318933153c7d6e23be9db5fdcfc770e52a35b7def290a9726b2a4649594",
+                        "mod_name": null,
+                        "object_class": "A_EnterCombatWith",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Actions/A_CTF_InterceptEngage.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "c594371bb97100907510f46c846dd5f5418e19c236fc00f410e5b4999cacef841008b0fbb6576ff1dee8ddf494d4631b7d4f7d0ef1c46f73fe12a6ebbf58e08d",
+                        "mod_name": null,
+                        "object_class": "A_Moveto_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Actions/A_CTF_MoveIntoPickup.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "96c9ae0e0b267b8512f1a92a0c18d3d6472cbe157ebe0bbd878cb8354c8cd4f582e702c025440137e22daf546db1cb27969f79b1c1171fda7fb2042b77ecc0fc",
+                        "mod_name": null,
+                        "object_class": "A_CTF_MoveToFixed_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Actions/A_CTF_MoveToCapture.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "7d892d345c668aac7ad274e83d3e34eb2903f7d49c45097a7cdfd7f8ad6b85abf9df3a5b892773ade45f410a2a2450ad11aa3c1e27bddabed333db93394c523c",
+                        "mod_name": null,
+                        "object_class": "A_Moveto_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Actions/A_CTF_MoveToFailSafe.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "4a9ccf8b0ada9a9d6d6016e49db6ab01d42f00479a5146a64a0e85c3dcf498f1b075bb4afa7f06c72c4839c6c15cc36e45bb0923ff806c7983b482456fd31aa7",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Action",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Actions/A_CTF_MoveToFixed.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "d3fed1fa983fb455c0791b25aa845b375d3403e51bc13d726a1e3f8a4eb8de4cb0e8f469809e92fee20fda45a180e3562f8c41776c0a05f6b17c213b7bc6b5f7",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Action",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Actions/A_CTF_MoveToStockClone.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "8505fa1293212d45f8216ab1af6c3c1196eeda87b3b8e5016d1bf581b994d1d7c2807a027d42e492bab27727c2545006d7f1754911f6ba78caaa61af01538859",
+                        "mod_name": null,
+                        "object_class": "A_UseInteractable_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Actions/A_CTF_ReturnInteract.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "3d1d9dbf8d9e9ed3ed6f6f27b9321db5a7eab4f50b59b4302fde8bf7e83a9e1e264a5e5f413c1949884b70736c74f643bc28eca929315c4ffbb188306c04669d",
+                        "mod_name": null,
+                        "object_class": "A_EnterCombatWith",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Actions/A_CTF_RushPickup.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "9d318a723f3dfaa52bd9db4644cddbb0e5331278e8cfe4227b75d076ea431bcc16620354ba968a23460a9d55084063947ecaccdfe7e8c74c7d657b4a54a0f6a9",
+                        "mod_name": null,
+                        "object_class": "A_EnterCombatWith",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Actions/bak/A_CTF_InterceptCharge_2026-12-08-07-43-52.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "55df50800387dc2d3f103c730bf5c8488a9feca6f0b528dd15c64b42344af8e25774aed9fff2d62d38b5b4b4c3d4803d86e1b88eb642fa8090279169f7ecf778",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_BehaviorSet",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/BehaviorSets/BS_CTF_Objectives.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "8c492139c22c0f95af0bf5112d73a683c6bf380ed3e5c9b027f5f4f33c80293bc30f6f388eaaddb37c2ade9deefd217b39c09241b4f7cacf5fbfc2e346086f24",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/B_CTF_CarrierEscape.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "be299ed699093db00d069cbd3278d8a9eda2b3612ba61231a39b6cde4482c6c5c4569e5820bdf8638c91a40e3b40f0936a9919523b42efbbc3d3ea915567713d",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/B_CTF_CarrierEscapeDeliver.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "f08b1606042081bc5d8c9a5668c8b96238ca561f70ef786d6f596a579a0d23cac171b663388c8e751ab7d57a8fca40bf81030dc9e9679f8cc044e001d726acb8",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/B_CTF_CarrierLoiter.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "0c946ee12a4ecfb754f6cc76450486a33e3e7cdba7db3fee739e46d70cfa6a4933c4a7a1458fe9cd1f59845b11a3fcc45063503f2b778052b05519d4ec365a16",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/B_CTF_DefendCarrier.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "e56102a529b2e515e4951754cbf0abda76806f91e533b39d252422d8b1a3d23abf2ff553a9d6a02cf2590a74ea68d1a90636b1052db8164d7f534f644fb488b2",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/B_CTF_DefendFlag.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "9649ed1322976ae3e894db05add97493209ed96dff7075b539440170f2203d6b595ed0bc127868bb9c7eb6cfd7ce2d0c1229930166838fc3d60ee2747d670e7f",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/B_CTF_DeliverFlag.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "d771da8c824563d52c38f2a59e3cda5f233cb8c466b1044f2d000ce25b79dc9e7487159428d241d3ca8857b7dcb6a5682a154fb7219435b1206af1b8bbdc2b5b",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/B_CTF_EscortCarrier.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "ec99731e821afeb1c5e72406d87140cd296500be9218b071093d0a5f196eb01cf5497d0ef2d8f69ab31eeef8760da2b9eb2c2875d22b48bf1e39fac70ed38dd5",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/B_CTF_GuardDroppedFlag.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "3c8617b2761e34c3dc2e7238b5d7479aed552163796ed9c2714ac594ca3bb8e5dd32d7536937f6af3042f7c9943d9d196159402eb48669449ad80da52d716f81",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/B_CTF_Intercept.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "500acc2572183de5dba8614dea43caeabd646d9e6ee69650f153539c3a21cc8254aa7db36fb80a524837849ce3b34fee49c8c6bd183e987d7b2466ab87697fab",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/B_CTF_InterceptCarrier.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "c36452acbec0ed091fecdea4a27984a0b646a823db6d55089f46dce0c735868bf7987652e2dc9e2beb5bd8c4ed1236d2f0318da80f673d0d424f5fd5a6d72f03",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/B_CTF_InterceptEngage.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "6eeba299c9bbb50c24a54ecda4b279f6a2a4d7758aad36131015f61d24b079f431c24a9447710590e4da2822fa031ee427a649429a2da5ff6f527fab21226303",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/B_CTF_PickupFlag.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "d9191016d7d6b6aed2d0f7fb90a144b65d50c1a4cd03a4701f7bf0b678825d5a27db9b714ff77b3764fa879dc20c3f2346d0fec6ff313e7fcab66ae116c83512",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/B_CTF_PickupFlagNear.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "6bd60397a3d704d84bebb09aac52125903c9d7d0ca2b886b3e4a5c0c1c9e64066004013868238ebd41dfc7e42f994fa0b0cd7e42905dccef654f9f584d4c28d5",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/B_CTF_ReturnFlag.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "e7d8e04bb41e6c09a868ddb714834b793cd0203cc3b7da2d1c94a8f1f8179a53f80ae04188234c301456e71f46f42aa98bb2a9c71be8a31c6eb8ba365b7961bf",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/bak/B_CTF_DeliverFlag.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "ac0db4a6db21e69d11ee1ddf830eceb919ebb3c0cc58c736bd67d21a0ed2bfa56d2c73aa6fc5e552599ba39df08ec666592194204c4cd79e573d16684410b8b5",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/bak/B_CTF_DeliverFlag_preDistanceFix.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "d5cb5e93728e0c1f54991283760fa4421bef2df717767345982f81f7a1c68c279988ce1567791717c24aa9f0c298cd918eb5080256bdb804bedaca507877a7c3",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/bak/B_CTF_EscortCarrier.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "083482e9e43609f687ef3ca4c71913443739db806b6ae1c79789261cdc16b276ce21ba4adcbc01c54e3161b4adea2dfd2705a5c5a5b57fc0d9f7034786c3bc77",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/bak/B_CTF_EscortCarrier_2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "e165811fd07d5f0053cd6d5c58a61f761ca4992724d61f450818dd8d1a72e6f1cc689dc9588ca7b80adfe9ac8ad833082aa42ebde047884f02c73bccea0b5b74",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/bak/B_CTF_GuardDroppedFlag_preCapFix.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "1cafb38e9d798ebfb4c2302b6148fd111117b7718d6a2c0222388dabb49ecfb3dc162e7ae145f9e58797edc973a6bf97485730d5d8c74feda76239d372afb68c",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/bak/B_CTF_InterceptCarrier.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "b422f2f2412fa87246ee9c7d5ea0f3219ea8cccd8c599755f3dd7549e814fe661da640ed3c898613e35c6726ebbdabe116e00bb2574c74a68d4946ac4af84f21",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/bak/B_CTF_PickupFlag.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "af3e2d6df8e6c254132617c249dad84730e2f0d42c20585bf1d3e203d0301cc2bb665caefd07af5dc6ef4d0318a1f6b829ac44d372a9a3b2b6050f150b40246e",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/bak/B_CTF_PickupFlag_preDistanceFix.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "e585710bc5857454e87f64adb458b5f9c21b20c823f923814bb6c14ca13f8a30a4eb2e0f5394484a5c3ef9c84b1f416192bb0f789d947dc3bbf9816fa04d53db",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/bak/B_CTF_ReturnFlag.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "cc2e5fde49a9affbbda38dd38e67ee1f492040bc5d9543c433e9e7f7b1d389147e2c1a7a4aea8eee4d02ac998dec1cccaece5dd6721eabb622fc881a081a5a40",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/bak/B_CTF_ReturnFlag_preCapFix.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "3bbbc6dc3769fc3bdef24b66448de972ca2ae9d78a22f0b82b487e95ea08c19b8cc6c95ba799d0bf8b3c17cbe3aa0af73f1659b59339e309ecfeb93e89a9e516",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Behavior",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Behaviors/bak/B_CTF_ReturnFlag_preDistanceFix.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "85275306ad5371c1303b2b43f3b029693a41704ce1597b97b2063cc055a5c9d9ff1871841e1d157a4ba97fc4ee82f33004125b156f945f82e7ad3429be5b9433",
+                        "mod_name": null,
+                        "object_class": "BlueprintFunctionLibrary",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/CTF_AILibrary.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "7a0ddfed2e9eee8284d9c25935fc98cee4d57d0e72bde558852ef7f0646a8dd74f57ce4828ae03fd6db86b07e36e4081ee4f05d67b88e16f9efe9548c52ea405",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_InputAxis",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Inputs/I_CTF_CaptureDistance.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "61ee6ee3902b268c96142055bf5ef315b61bb24f10f5a37de10f78a54120440396f5a897d4537d1b3a4e38c71cbf4718e7feaca16c45c3aff5de532fa7215034",
+                        "mod_name": null,
+                        "object_class": "I_Influence",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Inputs/I_CTF_CaptureInfluence.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "b77ea5f27337d2a9aff01e127a93a309e732fd0c85e96fc27922d6efbc59a193d4d7d9dd9424c84babe60ffe71d06667014ffce4771bba2a6f399a6b355afcbe",
+                        "mod_name": null,
+                        "object_class": "I_Influence",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Inputs/I_CTF_CarrierInfluence.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "fac381cfb16a602084f7872e1597cfe80f6f4de8ef5ce763d9a51bf22b06ee6bc16cf3149ed1b8678ffcdedae14d5b48878d01bef7584bf302df78f229740105",
+                        "mod_name": null,
+                        "object_class": "I_NumBotsTargettingActor",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Inputs/I_CTF_CrowdLimit.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "92e51023c66d6df2b20c0c800fdbc1802abc0e42068329dc6d62ab33430231872e6e306e548d9affb1ca74491278b91137574a09bc0ce772528921bf28e6ff7f",
+                        "mod_name": null,
+                        "object_class": "I_Distance",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Inputs/I_CTF_DistanceFar.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "fe3a7586e23007b248d9c04ee6fbd100f18098873ae04ec290e4dd9b8b88465d9fa02b4198b5a86ed1f0f8ed10b295f0950cade03cbbf3c59bbd4a70c0bf8da9",
+                        "mod_name": null,
+                        "object_class": "I_Distance",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Inputs/I_CTF_DistanceNear.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "53b1d345aea5125057da493c031536d6f5bec33876c1cb530cd21470f7d6b91472b5ee68e87068db5037a52b15c0861b4d57bd3977ba54b517597cf2a8a3956c",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_InputAxis",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Inputs/I_CTF_IsCarrier.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "b7e36dc7e2b702e7eff5d2a4c10eff878d69471658eed4131571ab8aaa69cca8c11ba8ed36a439d8f7ec01d4dcebffe288b371aeb3030869653d5de1e0ac6dfa",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_InputAxis",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/Inputs/I_CTF_NotCarrier.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "5deea470bdae1935f6a357d029e657c610da3be7f99fa17635810c680aa730187b60427ff92c3264f29cd0be86104a4fb4da93804a9b4a4cab581bcdcb44242f",
+                        "mod_name": null,
+                        "object_class": "TG_PerceivedCharacters",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/TargetGenerators/TG_CTF_Defend.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "32223c42ba87423371904e51b36dcbf517c4d1226e3e953dab3724ab24ed68406a131b98471d453341bd3485ab48bfdde80c1881400d4a1f9bb0bed00778c4d9",
+                        "mod_name": null,
+                        "object_class": "TG_ActorsWithAITag",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/TargetGenerators/TG_CTF_Deliver.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "74f29e05502c67fe956ed2eaa04f5f18e90dff0d0e2eb38e38e161f01c83152908425161bbaf5040a0429ef3163b5bb0cc794ffaf0d3cf428cb7cea0a543f49c",
+                        "mod_name": null,
+                        "object_class": "TG_PointsBesideActorsWithAITag",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/TargetGenerators/TG_CTF_Escort.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "42c72f0ba9e5c64d1ddbcb3a89d8bbe708645d047d284200ef0577038562a476e922cef89e708e87d649d8cba951820e6b454b727299b638c4f69661a9c4cda7",
+                        "mod_name": null,
+                        "object_class": "TG_ActorsWithAITag",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/TargetGenerators/TG_CTF_HomeFlag.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "255d905eb28ddc43e1e5a50d4c32577176e6e71c2491dc2ab62e1c33a4ea2563ac3793800b1416debd4179a4f7d1c661207df0f497de94768d7a9fb7b339ed19",
+                        "mod_name": null,
+                        "object_class": "TG_ActorsWithAITag",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/TargetGenerators/TG_CTF_Intercept.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "d713e33248213b3e7ed1c991962a18f0dd7909b940ab022e376be7736b9665466ff02e0b0b42206f20140cd64e4e65c6ec751381ead8adcfcb7092a8d88c963d",
+                        "mod_name": null,
+                        "object_class": "TG_ActorsWithAITag",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/TargetGenerators/TG_CTF_Pickup.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "a1010b531ade8f4a5283627642006744d7af58252eb41d306db50aa1ca591dcb69b3c5356d9f14864a93257311efe17a2279e9b25296b9866c1bde87c670176f",
+                        "mod_name": null,
+                        "object_class": "TG_ActorsWithAITag",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/TargetGenerators/TG_CTF_Return.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "65860ba14be0ac714eaa455edb5aeb1f7b5f333c70ef3af5eef8981e10bd6b7450bf423e690db1926c346e07287e7b845686913764dd5e2501063cf060801fc2",
+                        "mod_name": null,
+                        "object_class": "UtilityAI_Action",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/reimpl/A_Moveto.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "514d4635248436a358c08fe713b2b3267bae9b2a87c3c9c3e479eb7a7bc20da67c22653b9104343921608d9dc09a3fa02b4f75d0cb2e0f016c9855b6ec18a70d",
+                        "mod_name": null,
+                        "object_class": "Material",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/AI/test.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "0fcc1838b0610815c420d804092730c5ea71198bfdf2e68b1fe3aef6c376f3aa4a201ebfc4110ac1e16b653e81cdc1d4653919aba21cc379cf7fdc2d3b0e43d6",
+                        "mod_name": null,
+                        "object_class": "ActorComponent",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Core/CTF_FlagsComponent.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "be9de2edbfcabaa643dca89a8be4c6f9f28fd90f365ec6c4fd809f0af81c3889092db78bc14a67c31fe98d0f60f4811fd54ab1eadfa49666c42a641a504a0e13",
+                        "mod_name": null,
+                        "object_class": "StagedGameMode_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Core/CTF_Gamemode.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "b45d4368e482c37bcc085a23a6f3f7defc9cdb27abdfd66b19cbc6cffb6cd4507ae962c71e0b2686d66b96a3d3193375264fe90909d80456b195465ee8307503",
+                        "mod_name": null,
+                        "object_class": "UserDefinedStruct",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Core/CTF_HudState.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "f5f6bc77118f25650ed696d18b9dd899728aba97fc53c1c81f3e3f73e4fd273a258c5318f785ffeb0930a0f8a5b7197e057770578397405d464fdb95563e3508",
+                        "mod_name": null,
+                        "object_class": "HUDContainerSubWidget",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Core/CTF_HudWidget.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "8bf17be333555d0bdc6423dda0a2e9303e0a020cd1ff3c4d5ea4efee13518e5db2a8b471153269abb59c774c8d4324f0e33534de00b5adcb581c92c1aa625c5b",
+                        "mod_name": null,
+                        "object_class": "Interface",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Core/CTF_Mode_Interface.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "91105f94c6654a14ffd207b71c926f77a086c7a17980c3d039f5c1bd426e868e81ab4521bf756561463506897be5ad73233efe00c0a5f5df53df4b198c46b3c9",
+                        "mod_name": null,
+                        "object_class": "DataTable",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Core/CTF_ScoringDataTable.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "4dec3b37bd4e4de10875dce0d26d379377fe5d2d27406b2007d5d833c5df8b3d3b8230ce83f265f6ace420ac60fa1c2a4205fb85bff464f641fc34c5d8927e75",
+                        "mod_name": null,
+                        "object_class": "TBLGameModeSettings",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Core/CTF_Settings.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "4c6ba1edce6bd6afc86af3ae88eb560eb26be4c2d89898e8370930f5b58bf97c9f508d51d88b2540e4e1048bfcad56e4c48f6da7f4765c02e960fa72ea9f7b52",
+                        "mod_name": null,
+                        "object_class": "StandardStage_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Core/CTF_Stage.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "b60d6f41dc2d6c4555913f35582772e36666118c93f94c275191fd700d0b648101666dc662ed5013edfe70beb0c1441c421d26746fbed5bfca1c02be6be3d441",
+                        "mod_name": null,
+                        "object_class": "HUDContainerSubWidget",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Core/CTF_StageHudWidget.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "731c21262672927df3702825f0cfbeb311bf44689ff52085f1ddaee9badae5daeb3b49c5c1091d4f6543556b51150504fdfa574ebc5debdcb208b3eecd67d53d",
+                        "mod_name": null,
+                        "object_class": "UserDefinedStruct",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Core/CTF_Stage_Properties.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "ca4829377fe7a67fa9a5caf16d1ee03ab10378cae75cbfe7f8bb48a0afabb3643f8e725d48653904ed465529a34fde7c632dd4488fd96be0d68c3acdf45cdfd2",
+                        "mod_name": null,
+                        "object_class": "MapBuildDataRegistry",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Examples/CTF_ExampleMaps_BuiltData.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "9dc927a1e1ef45c3fff7af4350644dbc6406406dbf28b424c00ab8bac7ca69acda639284fd1a5883b541bbba67d7db57157a4c69796015338d5c79ac4b1451ee",
+                        "mod_name": null,
+                        "object_class": "MapBuildDataRegistry",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Examples/CTF_RudhelmHall_2_BuiltData.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "c9a89daa8c9d5943e6e85b350f4bee79068048a087b27b36cde3b3e10a2b7656870d412cc8f2bc032f323abafd7ffbfd8220e100ac4ab971015cc15c5b30724a",
+                        "mod_name": null,
+                        "object_class": "MapBuildDataRegistry",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Examples/CTF_RudhelmHall_BuiltData.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "f7b8ce2a394abd0b966d2f4dbe5763f309621a4576b14bd2a6e0c683028813155b104ca23f8c93bb22021970862615195d821cb49d5ca69aba674c94c53105ea",
+                        "mod_name": null,
+                        "object_class": "Actor",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/CTF_FlagState.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "5a2a87a7400f102f677738c082c8a092823bc9dc3aff2e714e33b8d9b1ccb7a206fb2b76f696f5fb1b7d7cf58dc00d83b9de8cc24e08b201334c60fef4998456",
+                        "mod_name": null,
+                        "object_class": "DA_CTF_FlagDef_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/DA_CTF_DefaultFlags.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "de2e7e90553da97714afd0ab70addc1a789443ff2c68b9455443b0a89fe6f113bda44e27979cf7a5a14949a9e4d4b4a8ce348024e7d91f6ea1f6b2df75904b06",
+                        "mod_name": null,
+                        "object_class": "PrimaryDataAsset",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/DA_CTF_FlagDef.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "04d79a903332ad86877cef2839d0eb3d0200b98ba7de0bcfab391068322526c20c71b6996ed164feb88e06a3e1e3d3b3cb2dd29e089d3242c907712c2797562a",
+                        "mod_name": null,
+                        "object_class": "UserDefinedEnum",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/Enums/ECTFAnnouncement.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "5ad61f962b966afef48bf7887ad3f00b9ea632c09b8ea75e8078c871752a2ccb7aab05f2f2179cdbe579cf7181d27369db26ea7707795e6ee361a925a40f0ca9",
+                        "mod_name": null,
+                        "object_class": "UserDefinedEnum",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/Enums/ECTFFlagEvent.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "a0ff6d08e953d4100c7cb40cf3efc4972237fa6a2870e19ee21db1c8c813bf027f606b12528b56dd99130b2f06e6fdf3351d173fdf9512b83d2f281385dd2488",
+                        "mod_name": null,
+                        "object_class": "UserDefinedEnum",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/Enums/ECTFFlagState.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "ba81a53af907fb0a300cf9b96907c91e295dfa06eb03e3bdd91ad6ff46debb187bd73c6ca5c71fc493b383a389aeaa3f9c92774f2ecf2c358417ee73224cd3ba",
+                        "mod_name": null,
+                        "object_class": "UserDefinedEnum",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/Enums/ECTFRepRole.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "bcd51e2790b1f47483a6f14f949316162c0313d4892779c115b7838149db8f087c8dc6303d6f46fc2d798b4be6ed60022099e3af777b2769a24cf56b278f32bc",
+                        "mod_name": null,
+                        "object_class": "Actor",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/Base/CTF_FlagActor_Base.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "d480daaa68b18324f4ee673f99344b8ae4eb31735a319029b5bd05350e9f37fbd04f611caaa30308f77b7980b9381a78480c6759ca95c10c5f850701a38ee007",
+                        "mod_name": null,
+                        "object_class": "CTF_FlagActor_Base_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/Base/CTF_FlagActor_Spawn_Base.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "b5b96618b911a45d3b0924c49a4a568d491ba62123948a4e4b7b3d2be5b17c324f37017592a23a748aa6c0fc9b986a917709914ab902f0b71e852747c72ea774",
+                        "mod_name": null,
+                        "object_class": "CTF_FlagActor_Base_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/Base/CTF_FlagActor_Static_Base.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "b4fc2e81da86dad8c8afc5eecdd407a5edf5f5c8e8ddc4c48d17c38e33a6c32e5b5b5a5686e71b3f6cd28137e68619a91d3edc90cfefa5277e60433d48416692",
+                        "mod_name": null,
+                        "object_class": "Actor",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/Base/CTF_FlagVisualBase.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "50a9bd2370f501d727463d618b788871a45ca6a94252ed8bada9c4aabd848e154b52566de9488333d85c458900806d817168fd9904d24f0a96b5080ce7166d73",
+                        "mod_name": null,
+                        "object_class": "DA_CTF_MarkerConfig_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/Base/CTF_Flag_MarkerConfig.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "b79c3eb9b7b5cfc30e7439425647f00dbb883fc030180873722b2179775caee197d42b0d951e516e6f0d3c7b809bf6a40ff57bda8f0b4f34cd76f30f91093884",
+                        "mod_name": null,
+                        "object_class": "UserDefinedStruct",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/Base/CTF_MarkerInfo.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "b2d0459830c73739c8107aad81d3ab9e27e5c2bf4fd158e41b9187868a93861c68ca8bdae805a3026e733d575d76c769fb5fc75529d2aa9fe74b8c951f70482e",
+                        "mod_name": null,
+                        "object_class": "UserDefinedStruct",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/Base/CTF_MarkerPresentation.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "e69b8fab1ae3642ff3e38c186a554e75f7979e3c966e05361a383246e66929c4dc6f1155cd85c74927ad79b8a3146c25d1e6281f9b3a70a8e54f956e3dbd9fbb",
+                        "mod_name": null,
+                        "object_class": "PrimaryDataAsset",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/Base/DA_CTF_MarkerConfig.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "848d92a584474f91ba826515bb62af5e1ce88b7fd2a5a1da64fde1209fefa43c8917d3cb064b8c18a1d193c9219090de29b6b793ce343efb6c2adcc31badcfee",
+                        "mod_name": null,
+                        "object_class": "MaterialInstanceConstant",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/Base/MI_CTF_Icon_Flag.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "186b9a9e12b34589f98cf9457125f87edd61cca2c5ceb3b61917e8b908fe880450975bc6527e1555a9a1c5e87e2e019e713cb318875438d62f571f518671c322",
+                        "mod_name": null,
+                        "object_class": "MaterialInstanceConstant",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/Base/MI_CTF_Icon_FlagBase.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "927bb042f4fbc6d77ea94b67d4a54f4607c32df3df97fe9a13039d792c72d7d2981742b2185f60b8a3df634fbba09d80cdde48245b4860f08e155173285d1782",
+                        "mod_name": null,
+                        "object_class": "ProgressHudMarker_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/Base/WBP_CTF_HudMarker.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "65ceb2a56cf581ad1d6cd808c4d4037687898176b36fb67b827db00b1a1ff17ad45febf823b6cb825428dd3ebeb44a4d41e3dcdca4d2422b9b75c49998751fca",
+                        "mod_name": null,
+                        "object_class": "ProgressHudMarker_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/Base/WBP_CTF_ProgressHudMarker.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "7945714afeb38a4a0cba80306c9a44e5f52f186ca13364bcc473b6048b94d70e96ef3a82302b3a7f15597064eaf53d729ade007363260220b76ae973a3bfa5d2",
+                        "mod_name": null,
+                        "object_class": "ReplicationTestActorComponent",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/CTF_FlagRepresentationComponent.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "353c8568e6cfcf8795c105e2f676910900e4f6cc5883fbcb68e03ae0035199da5780a0a497ec7d595015f98530f9d6285ce20d31e0d64c02added9374e3004d6",
+                        "mod_name": null,
+                        "object_class": "ActorComponent",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/CTF_FlagVisualHostComponent.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "1ccdc8d5c9f96786719d5488baf0fc2a21ada7ecdf188a2c916a448cc4014520b9b0a8dad0868d1884416c6a355518b3b26e9da8e8a7911ec92a266fc2e18d26",
+                        "mod_name": null,
+                        "object_class": "BlueprintFunctionLibrary",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/Flags/CTF_FlagLibrary.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "16c2e6612e189c489cc2bbeb95fe8f84bdeab291b96aa622bc92b063adddaa824ac4bf31f94a74033d1c7e52be441ac89689fbe400c31029bf408761d74a83d2",
+                        "mod_name": null,
+                        "object_class": "CTF_FlagVisualBase_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/Flags/CTF_FlagVisual_Flag.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "e4cb907b26723af5b7e33da4cfdd04f1a3260a23a31fd20de9e65dd7cd5805941ac60491474da664e94c8a8373417224d7ec551bf22f7a6cb23dec1e01488954",
+                        "mod_name": null,
+                        "object_class": "CTF_FlagActor_Spawn_Base_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/Flags/CTF_Flag_Spawn.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "01a3e5e21b7e63d2958edefb64a38c9a84cec9b25f0ea042663db2a872e7bf97932a3591c70e6e5d5b5844c5688ef1dc82b56dd612a8f9d2eef334830002d730",
+                        "mod_name": null,
+                        "object_class": "CTF_FlagActor_Static_Base_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/Flags/CTF_Flag_Static.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "e1f5cb893fbac2fb462cad2902b0966a58a0207b6a4df494362b72040e5c2eb683c78d396c836b55f3ab3fc5b8a672a46264b69c2ae0449dcc093b2bf37900e9",
+                        "mod_name": null,
+                        "object_class": "Weapon_Spear_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/Flags/CTF_Flag_Weapon.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "eb6137b25c561daa6324bb224525d83e906ebff39ae2d2bf07a54a53fc21f437692ce342a146e3ad5198343a234328de73dd6267847a750a91b383e9840d1a92",
+                        "mod_name": null,
+                        "object_class": "MaterialInstanceConstant",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/Flags/Model/MI_CTF_Flag.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "2c0db7c7ea60a897fc25489d67dd4cff853592038533fadba400be5a6d00ae7f0276a0fcf2c0fe86e0cae01050596b908da92ecfc4f806d741f0a943d7f48805",
+                        "mod_name": null,
+                        "object_class": "Material",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/Flags/Model/M_CTF_Flag.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "f3a94e8591ef47e31b213fb5a546675f9aef3909bbb6c81749f33385590c99b612cbe7894e3c9980b8ab2401b0b0f78e4e28b1819fe1235431f2f4bca94c13e1",
+                        "mod_name": null,
+                        "object_class": "SkeletalMesh",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/Flags/Model/SKM_CTF_Flag.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "c16e46235bf2660c9c1f74ef216784499863434f11edf1c01db23f85b7b1b6904f7b977f2273251175c0b3aa4d2ad11a1d40a2772742d48224fcc9df3acc5f7a",
+                        "mod_name": null,
+                        "object_class": "PhysicsAsset",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/Flags/Model/SKM_CTF_Flag_PhysicsAsset.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "6accbe0951e267376a31b13f8df6cc853aacf6ffd1a6e9e5e8aa5450be423c964423496c09511601a9784c44304811500edfa83c21bbdfe6a585a0a15ccba13c",
+                        "mod_name": null,
+                        "object_class": "Skeleton",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/Flags/Model/SKM_CTF_Flag_Skeleton.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "dcd28d03ca77d0738077c3879b824a8915f75ef1939dfe624d83bdd582e8709f83228bea956bb2a1ab960ffd7eacbe9efd6c3701ce8a8304c5fedc4c140bfda3",
+                        "mod_name": null,
+                        "object_class": "Actor",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/old/CTF_FlagActor_Spawn_old.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "470c0024c1767c5d8af1eb7e701778d39224ce6b0e6fc80112a096ead1c87dd641f2f2bc64eb23b02ca56e9418141c01eccbb76aad71f6548d2f7dd5b05373cf",
+                        "mod_name": null,
+                        "object_class": "Actor",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Flag/FlagActors/old/CTF_FlagActor_Static_old.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "701c791bb699d91d80d9c2417a8f7f98f67984e8f34f5b036373e75adafde41a4feaa9678eccc97cf62440c983bf7d6eca353c3771b8003f9046084329748af0",
+                        "mod_name": null,
+                        "object_class": "ActorComponent",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Installers/BP_AIBehaviorSetInstaller_CDO.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "2379002b364049a0d9e6eabe6c744a451749515cc8b41c47492d60c639310cc6f0b386acd2668645d94b686ad1177ad90727e8d1af4c050db39bdb9fe82f8f23",
+                        "mod_name": null,
+                        "object_class": "ActorComponent",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Installers/BP_AIBehaviorSetInstaller_Possess.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "4ed925690363f97828ddbfa3cac870725c53bd34728126cf3e89bd0fa2ec9d39ce6737070b44f6528ba62c74b3a307b33458b754d2eacefb3c508abb027b8a49",
+                        "mod_name": null,
+                        "object_class": "ActorComponent",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Installers/BP_AIBehaviorSetInstaller_Visualizer.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "28a0ed3cb61242c4e7b604f396ffa62060ed1f156da4b1bb51ecd5e09964bdda0f60ce305a895d797109fcedb8451845f9419445bc713b84e81067be17abac39",
+                        "mod_name": null,
+                        "object_class": "WidgetComponent",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Installers/BP_AIBehavior_Visualizer.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "191de7b891baaf6980e04bde02067a3389c92b0772a576aa5ddbce496e53091b1d7f21c729e370921ded137221d6823190514ef5eaef4b729f6f0d609c187e06",
+                        "mod_name": null,
+                        "object_class": "UserWidget",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Installers/BP_AIBehavior_VisualizerWidget.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "5ed49334d8756934827dfa6c4ab4753c2419c9f49bfd4ca2a34c07d74b35b46093ffcfe480c826924a6643de84deac5aceb48d198d839121dc0f42951a7c8b20",
+                        "mod_name": null,
+                        "object_class": "PrimaryDataAsset",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Installers/BP_CTF_PersistentData.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "a9fbae60b26f7612314e8004929abd036ca890e4badc4f696c01334fa4b593c1de075e1e9d3981e671f8da7b4d7ac79860a9bd94cf42fb760ea027bac25bec49",
+                        "mod_name": null,
+                        "object_class": "BP_CTF_PersistentData_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Installers/DA_CTF_PersistentData.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "a02da0c74ce607a8a213d4578c60d1809f1fb32b95676173f188992a48d27fe10a4eb76ee515dd13f784e5d7ce020d27d1f2db0a897b6f40c5ccff44a18fd9ba",
+                        "mod_name": null,
+                        "object_class": "MaterialInstanceConstant",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Materials/MI_FlagIcon.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "c67ae6155c0a4d506fc81df9a2727ef8036bf80a805332640536063400497a4571df270a753b5913334058a5287fd5c435ec695900c3c39aaceb89f9242f3c35",
+                        "mod_name": null,
+                        "object_class": "MaterialInstanceConstant",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Materials/MI_FlagIcon_Captured.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "201384942ea53269ee29e0c7d07b6cef0e220e2e17cdfa5717f428b3728ebee1b310f571e58d6e7d57d1c476220faa229762d5b79f8341a9aa7f67788a03b4ef",
+                        "mod_name": null,
+                        "object_class": "Material",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Materials/M_FlagIcon.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "f10b6aa1438d4198be6ac075ad6d5f371c8b04e102d889722e1065ee943053a98e1204b0278b453ab9097819f648f727cf80a2ea36a3ee997e438877be62b173",
+                        "mod_name": null,
+                        "object_class": "Actor",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/ReplicationTests/BP_CTF_ProbeActor.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "bc907d7cbbf5285932b2f85b5688b9b83d4a8421629b3469d34e13416d296a3445bb597413ca831f2cec36e4bc24582b5fdf5cddfa0eeec290daeb6243b52c40",
+                        "mod_name": null,
+                        "object_class": "Weapon_Spear_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/ReplicationTests/BP_CTF_ProbeCarried.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "42b9a93164d482d65dcc8410e16a75320ed3a07ac5ab6655f2ad46b40b2683fbecdc0ac1bcc8521aa0dcc4c256ea0253e0677674d7429c945ec78c5878ce3810",
+                        "mod_name": null,
+                        "object_class": "ReplicationTestActorComponent",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/ReplicationTests/BP_CTF_ReplicationProbe.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "0002b3d4e46c96d57f08e5c66093fe251f884057fd854f9ad8de468c459a063985019c034b6e50bf674b95e8da55cf101ba75d40acc67a001cfa5a39704fb183",
+                        "mod_name": null,
+                        "object_class": "DA_CTF_FlagDef_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/ReplicationTests/DA_CTF_DefaultFlags_ReplTest.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "872fad194be4a9142a819e59f5ef300d0c87d7ffbf56078e4aec2928c98e121a8c475cbe4bdf15faaf016bcfec4bff517ad7a8a75309ab5c04d81bcf057614b7",
+                        "mod_name": null,
+                        "object_class": "VOAnnouncer_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/CTF_VOAnnouncer.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "b5068e8bd9f5e0ea5b600cacae22e2ef3515fb6f39c44653337aca668d566522dffa2573f646906f46df89c1073bf7b76875211230839d25eebd91461008c87d",
+                        "mod_name": null,
+                        "object_class": "VOAnnouncerComponent_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/CTF_VOAnnouncerComponent.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "598ad386237f8b697b6a18bfbad7624359fb8acb7d99b20f64f882b70910a386c1636b0bcda15d5be1cac455b2036b77e0b22428ae563860b44a6cc2f22f1bf2",
+                        "mod_name": null,
+                        "object_class": "DataTable",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/CTF_VOEventConfigTable.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "32988d18f958b0ededd7ba381041e8ecb1edac5e8a7e926f215199d854c8d91131efcf54238004580ad3e1434f3b2b8356b97f069e12226b536f4170a4bedeba",
+                        "mod_name": null,
+                        "object_class": "DataTable",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/CTF_VOLineTable.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "f12466aafcde70e45ddd397c1203aa0b4ca31dedf3ad6abd4c751afc8c7ffc7a8bdbb395216cc5dddda5fb29bd46e04dfbaaddba978634104c13ad139f5bee1a",
+                        "mod_name": null,
+                        "object_class": "UserDefinedEnum",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/ECTFWorldEvent.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "828cccf346a0c1a3b74441e79861234cde90b0a520676b0e8b5739f7ef06b6eedc3f48d9422ce2a1d85184d64261cf20054d43589db445f4ddea8b64c1c8c857",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_both_flags_taken_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "be789ce6c43084139de845c3f94c25156ef2eb4503fba1b42e4813387b10b6711267cf3125573b2a02cb1b6e322fc0323b1a3f9dd44a3dc065161134b27f9224",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_both_flags_taken_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "503461b8f0e0da4498b361c0831b2b1a540ea49499790945b34fc915c615192f7b04895c042ec41cc479854b7d2163a1a9417979269c6bb35b1295ea036b2944",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_both_flags_taken_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "56a0b4a0ca3a69ebfc94f0f7a64dcbe7337a9721f2d0fcec90a0863765bf1bcacb6ffc773d26fb4323267e31a57bf5cae954d60a7ee92f85480bffe432d8d092",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_carrier_near_base_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "2f48ff25624de13ab39bb7db7d5974546bb5ff3f18d67da3f0a59603d0cc3a0268da94e28a74ae7b9f8a57a44ac9ae4cc1b3b11b5a515a0e1ffb4e9455c3ac7c",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_carrier_near_base_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "c50b98e0f165b5e01c900306b01dcdfabc8e00222b74305039c51380bc13521231ce62f82fd81b77bc545deb4cef31f15d020f0a01829d2844331092c4678aaa",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_carrier_near_base_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "c8bedc4bf86ae386f9cfe9eae2741780994249be90fb8b3bce2b8cfc3b852964a64a2ad011a8310ec74708a2fcf9be50fd1bd9e24b077e3c24ebf2547c8d8566",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_defeat_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "ab5a963c7539ed5c2212522bc91d5aea21fffd4718158d7651d786eeb5bccf3f0d7c36a6cb1aeff84635ffe2f701dcfaaaf5689ffd29f71d10df1e7c2317ead1",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_defeat_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "ca858e23e9a211f4e35b99af102ff5deb0ff67df7836c68ef0a1e4347fab5c64e359e37aa0e2ebd07ab7092ce6cb39f2a60970079526f24fa0df501dd33e386d",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_defeat_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "f5197a32527cb499342c1960063ac7aa1831cfea7eb2d61a224655b10c9a36a6f606d94e35ab2e01a5cd62d613e3ae67337076602415d9224a3b1eed9a76a831",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_enemy_captured_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "8bbaf03de43c0d720364c5abeb49b93b348b3c630957f88244290217fd7bba5539ae58bf1d98a30b2375c77d5c234362ba5b7da548ae29521dafc31db1d118bd",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_enemy_captured_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "80c3ff0741bdcb15104faccc914c6bd6be1ed8cf169fd1bea55b9820772b2bbe83714bd06f72f742190793e57f30ae04df5beb43bdc59794900559a6c7b287e1",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_enemy_captured_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "9a12439ebfc4041661fd531128d4914acf8ad36cec2498c79990fe4c4785fc625518185bfbe3393af5a79e455f6ffec5beedb6009151c6f8b9b5ab8ecfe21db9",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_enemy_flag_dropped_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "9837601ed4343d6be3f7a6550003e73b20977a84dc6d6a0a73571b20359a2ab5dc4128fa1987cdb10fefa8cdf09fb0f35339b4df15f20f6b3d6e7f0ba4e1f247",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_enemy_flag_dropped_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "22f3fd162537a5a50533f3c38d5ab9cf3cbffda48cacb70ad4c705ec9ceccfc4cb9a0fe974a76790c2b34ff74e29e57763ef57ac876b4ca99bfe87d9fe019071",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_enemy_flag_dropped_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "a678ff9bfaf6af287c705e38761b8292872f82ec199a722d20a14cb5d0fc1518c3874c420ca55e794b37086919bb904037a662379db93b8a2dd42b8fc45969a5",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_enemy_flag_returned_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "3a14f13081d40f0765c626a0b93eeea73674fa9eb2a445c2ae2aee1e99c920587f86507143e67ba6c01e98ea6d354949beadfe28e358f85a7b13c4d921d47af3",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_enemy_flag_returned_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "c8d91e552c81adb46e7ab61ac9647c56440b8dabcbbe1cb8873cca1d40fc98b2dbbb10a504261625526e42a85968a06f61b8a073df1fee7292bdc4f3be96fcec",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_enemy_flag_returned_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "f70fd93193a56f29b7887e8af34e8ce515abe69a4b09fae81b24a9ebde190df9e75151a7fa20869cd0f282b8ce56b34dcdcc4a339d1b871a1e9777ff8da8bb40",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_enemy_flag_taken_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "131cff3942fef16fe778a1e0edae4a075addb922ff0c3faa0ee94daecccde485e3ee53e7403ef4d57161885a00909189287624d2a8582507ae1b7cc38c3feebc",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_enemy_flag_taken_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "ac4d12f79faf0c8decb131918fb62c66da894c03c97d2a9202f93fffc948ec8ed93b4b3c346852b4e23aa039eb20ac27d3304f267d130ae0e8ba51372e63f7ca",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_enemy_flag_taken_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "eac3e7c45c102e0bd6c24b4f16fcbe54d5faed92cb29d9caf39a112b594c099bfdb68f83c5b32f38e1bf1565ceb2ba458021344560c31f19ac7774cd4dee7f17",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_enemy_needs_1_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "e323e363a968bccfc345628d0da8ebbdef283108e68852885f6c0c9ec89ecaae19462acbf1fc586603e6c948bf16489b81abe4d18df044c484a5ac9e9e763fa2",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_enemy_needs_1_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "7eba8a91b1949a78fd2e00b274b31ca9d9fd7feab8f5e2ee6a7d01ea125d42eb83f26f23843e48e8c095ba6f8a29f6f1d350a9e768bfad824c6bcc7afa2b6d19",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_enemy_needs_1_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "a486feca9ed223315ac59ba767c68b3950960e68bf1f5f75bffd6c6ba17c6fcbe154bbc94fa6f1a6c63aaf821eeb3c1f5e5736b17091143a94cedc6cad87e9b5",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_enemy_needs_2_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "02c7805022623620f74ac0b4dba1247d2a6da62e27b546a39efac396bbfc83bd07a9f8ea2d4d05f67adb4cc851ca84aebbd54fbaa9c85512131820c914a1bfdf",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_enemy_needs_2_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "c1b1bc5e5d50ddf5d008f03291bf8a45bdfbde511310ac724da60bf109f81e8b81b170d46ca38a7153431c2526e7b079a789589882c1cc2ee84efe7ef696fbe7",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_enemy_needs_2_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "a4b6a998cab62de82ef4468813ca55f74f6204f3abd5f2306b5ea908080e22d9b66d75d4fe5e6eee1807cc71b172e163524dcac5ba2f0a7c56fb7cc50ce7a53f",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_enemy_needs_3_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "b111a3a54511e9d11d82d9253266ce8918bb41838e133591ca4ffb6527e4763b54ed69c297fe8a8118a522514c75c0b6afabe7db870a0337e871c0bfd761bf4e",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_enemy_needs_3_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "9b21e9d0b8cba5c06d0e1a577d3faf8eaf8e77f87770f0fbbdf921974e6d7ae2c2b6d9ce5fc27fe75c92662d924206676f975f4209f35c3f0d6fc620d8273d76",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_enemy_needs_3_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "1fb876eab8df612fd14bf30e93702d1722d3157a791c8b0013e77dc166e60fbd4813ecfa418a79c806f44f11dda05e017396aa17030b35e1e18f6e3ec5ec37d6",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_lead_lost_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "8f4252bc61e543637c8ff23f272af3ed3dda7e0f35a6129fa565ece3e2d29a18cc49033f66fb8dc1102c73bf6d7f6d8b0ac22b3f3719f7b64811f5043bc7de30",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_lead_lost_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "7a7c02abe93342975098da3f40cff958c83f4da0e782e102c8ceccc8b3d34cb616cccd81ab86e84993c6048c023d0add6eff27a22135d0c0684001d8ffa2b83c",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_lead_lost_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "971b5a04fd10c8ff75a008feb0a86adafac0753ffccd70e6bde90c4fa9edb49949bd31310805a57254f7901168b5f1ffe0d80ff335d1233dac0dd55263bee860",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_lead_taken_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "35b76dc8a4dafdfbf97c671071ccef42f704ad9de416a9a2d04297bb3cf2790e3f96c31263af11ae5173801cfcaab79b387c11ec63a14eb7c5c59d59f78f5693",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_lead_taken_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "2ebdbfa387f45cc6c09696a5bb17fbd182aa89cb616816d9900964f2f0356f91a027b076e05d38056bb549608b6ca8b98cf89d51cac5aca24ad2e1831769d4f2",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_lead_taken_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "d6318acfc6ddc0d8c4c167f4bffcba9638e8167a741639dd1962393c044f263f76d1917b8cfd51b966d292f288cdcae4778209e36a669d680c96aea423db44ec",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_match_start_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "d59068e74f59ff62a95906313c404f892d1afca6c26952550c6d89e1bc352ac040f9c41497690857279a6d01927208f15b510dd9dc13664f8f5bb2b0c0ed040b",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_match_start_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "295d52ea353243982be8dd61a6294d489661d61e67063ddd4a746bb01bf73c2977df748a61740f5d5b56e2175c8cc64226d1bbc2d4ab5f4a3923fed6e906faf6",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_match_start_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "de993275ec604e434fb6afe31719a025573afd2feca8055f7c4dbf046388bacb2b727e59eda23786022966db66d71f8bfa289a004bdf214dfca8bada97b7e71a",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_our_flag_dropped_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "40c0f75ac83aab9164a5cbb947a99cd094b1270288c78091bc1458db66eaae92cb843dd9b0b49b53feb5aa5350c8fa50e0c6b02766f47669180487026e170f32",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_our_flag_dropped_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "44d1748ce0db9e1f052347541dfd7cc1c80405adb0b03026e21d93ce210e0ac70bc7fb65f7a5fe5f6cf8b2d59fa7ba5216e69fdbc16d40d6ddb33a9d5588b8f9",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_our_flag_dropped_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "54f796ec91225b60d356402f55d62eda815bb632e5127e0ee9eaf557091a5cbdf7171bb9ede61be2fb333208ad4ffd8db3ccb95653906aa600ef5876fc88cdb2",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_our_flag_returned_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "77f9323839e4ded48901544d697ae18e3bc5a83f187dfb3584c71e74de2420aba1c77839c47d6bac40a5d732b7d0e3c2bf54150f1fb848bd00111db74ddfbd99",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_our_flag_returned_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "e270d54150bfe0a91a21083d89917304683b1d33887e7614b1466148bb47532fc22519e837a91e64651ea358fd33f2c3daa8709e90b78b0bc0e2684ca6796d86",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_our_flag_returned_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "5091222d936b112751a9c1fcd9c396b137ac29bfdc2791c664e37fcdf77d47360feb7725c16a56c646f37700fc66799f1343cd244f88e7c2361b6f9f55ce3960",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_our_flag_taken_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "05c76d3b1c7d268aabe8f99e24dbe8d80c7733935eec3978c486e161086f9b1188957791f6b46b45f7c9f4ab25d4150dda6146543bad03f008e63ecff96e4d49",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_our_flag_taken_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "1745bb5a455f2c21019a6820528dc6656d1bb4f138b027404e0abe6f1da9272510739435d6e5417b040b99ad5b142abec925d0de1ab24933747c921385906e65",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_our_flag_taken_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "91b7d86dd432289a8e205982b35a57c0b2b6c70bcc5312d4eaeb0b90fc229ff6a9246db7f0658c66b9a25275bea89c5b11b54a063e0d46d7486bbe3afb81b36a",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_our_flag_taken_vs_mason_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "eeb9bb049fec527c93cdc1b4ac9a606569028a51daf023874a76ef03f31872e0fc99a43cafa1afe67acd038006f2da1bdfed65935ebdb0916c45e8adb940d764",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_our_flag_taken_vs_mason_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "484f14330600bdd648547e8ba8d124d6e4ca1d19ff058076c0ff444f00ff4b6e332d2ce2e81f66704ddeea6535256b8d81af0554ded14ecebcc2d08e2e043941",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_our_flag_taken_vs_mason_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "1e48f5236d7e74c85718b74a2c1b44f7c93e38b61f9b3be4f00fdc76e4e0c5706970b816ffc3167182b244fe8820c8155ad8fb6004182ee19dadd636ee243c58",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_our_flag_taken_vs_tenosia_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "eaa56d492805faa60a1e7648ffd750ad96070be81a2e52920d44fc616a527d36b3ca7c72e6f22ebc7d74a7d1aee3817dc28a29d3940b5468eaa0ba2a662a4d69",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_our_flag_taken_vs_tenosia_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "1bbab574fd243c0b65beac7bcd0982fd94ea9d0fa57f18c10b1a9eaa7dd7601f6f26b96587cf84f5f281b8c182e30ad06c6e8672e1880d0d58b37cc9f1d4a2e0",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_our_flag_taken_vs_tenosia_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "e3bbec4797db86935651f5e2884eef984665eea51dfdfc197d8f2b579708c508af0b3f01cd1b1bc5e0621c18e7c5aca48d3a1c400b11c4c0e98be4f4c6d4d29a",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_scores_tied_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "7b3fafd8b0a87a155d9f592f1d42d2f5ce536e05adb763173d477cd973a5a34fbe23d8309af07dfae28ebe1cc34f5ff12b02f786f646d312edbf8960cdc9343b",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_scores_tied_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "9491b91669fe04554bfdb292f2c59ed9eca74ab0c61b957c5efdf32da629ca746e705a4982cdccfbdcbe8237c9be1238cd549532cb5e3ada849b800d2e69d6cf",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_scores_tied_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "aa752b5bc743a768e7de1576d259c22f6c46a9b6aa9ed21f1a0b84a367eb9e0f8ca4dea51ccc5638929e315e2478164c11b2db84af3b2d7f370c022a6445a511",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_sudden_death_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "c09d3102e9f826b5c744733778e4eb06e37f6ced1817430d67bf68b347ee6cd3cb6821128cb903df3ee9333c66b94ac3d5e04c7a79972e3e4a5ebe5ee6a64e71",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_sudden_death_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "048a4349376feec619eb599929a31a4374f7ac266161a8579c7957b7310bd2eedbb1fcfb782e0328beb87d3255200aef6cc4b64d70d7c2e32e8a6f03daf10e62",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_sudden_death_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "241df0c4c1909007508843627b0b6853a77144bd75b1d739428fdc708d43d1ebcf4367abfd8fb8787ed457d44aae57a46c859fe7b9d8cf9ccdd9b7dc3b3df0ab",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_time_low_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "f9abc5e6a9c1614e6b1363a5b966e68d2b1f2154ee6f551fd3ea308670b37d7efefffb85acb1ef66d5e84c07cf3637851b0a50a8e7ec5ce09cb7e6f5338a6927",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_time_low_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "c235facc378b8b5127f20f89f56888cfb30afb3f08dbffd8ffde85b64329b248f0fd3a9879dec9cd5d9a0963d54927b120d4ac62865fa51709397c8a41815c9e",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_time_low_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "e0a66032ae29d953a8df2fb9c79ca75ee200239fa90511eb22272109a6457d792f04a24ced5cee9054bc58b752428eac498e4487c26f98f4c7656937f359f0f0",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_victory_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "3db04e78efae987966de3148202f818508d46387ed37724e33e5ed657474ff6a48ca88145bc013a807c95320ff1721c8ecc03002a281ba3bd1b6672d27b93483",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_victory_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "88eced3ee91adf54d095900b75fefb37199b22fc9f764c186e33f588b373d67706fdf06450b808da5f6aa9883c1f25ff706714e040338cdfea1bb78ec41011eb",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_victory_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "1167452db85f6da8b4e278e210bb8008f5f016c9e11a2fd613cf8d1eaceeae2049de1e4c189fac384f5e4f0ee08b5dac7ce290cc87d8696c6b3b01dbdab4e8b0",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_we_captured_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "22f76b9d62d635f57feb8401513d6540d5f06efe73c6b096dfaee749eada0f788e28f5e279162c7e849f23c8915e322535670695d627799916a6f17f66afd59c",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_we_captured_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "715a33f9ec89c907cc8a54309607019abc4530b401d248a4fcdf9d4a3f63c500f24b6df47973e797b204592cea10b8d91f2c3dbb2d645f3cbb9f670c09a10627",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_we_captured_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "fb42d32940a1089a8b791b459236bdaddfd8a02d68473156b85ac5a6d19c79ee11ff89c9fe9d8f82dc9fb05a1208d4bd7e9acb60132eb8498e16756343edea38",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_we_captured_vs_mason_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "6e632c2579be5d39b7a9db550b1ff5acc707c87a0e67bc98134ff3bad582ef0ec29e85991425b569161259d6ee17eaf38d8c5540af3a891c6c9ee0f4bce27756",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_we_captured_vs_mason_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "c645e75e5b0151901b74a11b83167568926c715d5ef3654446c2adf875b7d91236c150fd79dbc9e7014c55eb8a75d0f7f8d456488ea463982da5e7737c1dbf29",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_we_captured_vs_mason_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "c5f63f56766ba29d149fc27f1b70cf040e7da7d6f332f3ccc6e540a97615666384b691139b91825fe95c3ff761dd00090a754826a67e633f2a451ec4fd11850b",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_we_captured_vs_tenosia_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "be08651e171ff5ada89a11940e51dd71ac118151c9bc0554537cbec4132cdc904bc6f5d27cc76d1d59194e7bd4761d9f1280038b09024247d3e335174bf811bd",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_we_captured_vs_tenosia_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "26a4ab08d19c83a65909c99e1122069cd30d7b184e3628b994227cfb70683790159198f381e960665d54ffe9aebcf7b26f5d1f3167b38792176f568920609151",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_we_captured_vs_tenosia_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "2f19023a79ab7fe8ea83153dca623924b9d463cee44b2583c6cc81e8e10ca47fc4b1a43d67b86899bc0a9787d104b817058ec89724a6d3ce681cd6509cec7b9a",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_we_need_1_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "37134594efe258c6738ee076b75671e2cbe29c82bb9ff117455bc2f13948b54c070a615870481debdf9d1b08bbc5d5ae2fc6967a014d0a709fe9154fdc262f5f",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_we_need_1_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "d2351d1e4d98e329cc7ccf0ced4a40cdebdcab5d43beea8c12eddd579aea68b9d7e21cbc993c0b5d7f155281a23137d04b9cb4c2ba32472174da297eefca688c",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_we_need_1_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "2dd058c372563c42a7808ec03b4789f19f9d7a09072615bbe24799ecb244728cc2dfb4e4cee74898ad6952d3956d130ed80f45545e838ddaba22bd18d8222329",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_we_need_2_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "49b5be1ce268747c5d843a30b204da437c91393fd363e1b6337f22abfe9aa47043671787584094e3b5c8d7aa7e07829dd0ce44dd9fc06802ef40d027c5fb29c7",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_we_need_2_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "8812e41999c4bb10e82fda46a25e099f1de91c97cd81955bb97800432034385e888a7806737bbec72ec12eecaf17a6e02c73e1ff50a9205716ec3fdcf01abc03",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_we_need_2_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "70418181cddfc913acc98bc617eb40ed286f078300c64c47b5a989cc7a986e2ba7801f18e0aa7166e4603e68ef5d7d729ed3645d34aa0b3c9b16cbf8292bda8a",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_we_need_3_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "7d440669978a4f77df2bf74d9fb61d12a7f0e92ffbd8a32fdbceb7a0d6c9dc94cafb991d2ff6aa8075205569bdfa4a6a6126daf9b5497bbf49d7b4bcafa9aa07",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_we_need_3_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "968fd4a9efe0c8a964e7c5af9b0b837ad17abf1ac841e41ce3dea1c35cdb7b709145de5e707e03273f1190625f6ba342f9d48837d1ec6131ecef3538aab1fbec",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Agatha/agatha_we_need_3_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "cd4456d67b61c14dba4db40e8c92a5296f559e6388042cd9f41d0b77dd539d728ef69ca4e0373f61dba27032ee38caa64e6b67a19f19cae41718297335633fdb",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_both_flags_taken_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "2a0beb6184fabc40778040351fecb32f6a6bd9da89fd907c4f5252d2e91204ef7b13f1ef000657003ad27ebd9ed6cafc7012e6c009b2ad6f920e1b2830baf4b2",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_both_flags_taken_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "9696febc3f48b89432d2e13fc21eac431434ba09341c700a4c24fc45114c336ca7981728357bd2f79d6c8f7fc7b29c90eef8aaf1a96799082679406c32aa9dc1",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_both_flags_taken_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "761706d167294a48b54da9e8e282c4310b629cc57f1899824c893aeffdaf112cbcadaaf3ba8814ab3acc993238d228333f9956f9ab37b2014259dda299b1ed87",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_carrier_near_base_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "9c47252da7f0b232af6b6083ad7406ca70d3fc745bde334b9e9dd41a75b5ccea502b124156df822c0de0047d200dcb4c8c3105aa17f966ab8c2fe42bb14291b6",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_carrier_near_base_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "5d4124c7025b595d6ce0604800fbbe2f1c51b0a4135978f5f25a8b03fb7ec20e0bba7e08f34a805913843a52fc74abc773e32f902440360b9562f3b07836982f",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_carrier_near_base_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "d8291f4b068c97b515cdaab40c64bb80d64bca4863ba534c9e97d3f48f2de2f4edf27a05b770f4a6ada52219b26dfa1163de7a26e51d228d1a190d4ff64c4f1a",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_defeat_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "3dae378677aa105b87d5aaa131c214607f0be08162742ba4a18c6330a84ae2bb54e46edd26a4d4abab6c0b51e2e3e3b8be874bad9116489c22cbb48326eb3143",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_defeat_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "e515623ca1a5f2c248393ff1c11a20c416a0132789b6af971c418b54240390239fd4d2bef54bb614bc0bd33683d7d8220387d0f102eb3ccebb3e6cd359e3f4b4",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_defeat_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "14a617690a7e09a5be815264fca2e64b9811540ca6d23191a3fcf7d06d12c5d08d992d1ef1e2664c7073c5f9a735bac924881ec8c6ded0dad109b61865a9b426",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_enemy_captured_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "5482a98fb28ca225b931ce69f34f0e120bda7d0d5bb9b44f975a6ee4f7a21278b60316be4d07841be44e549ed386c6cb26bd3cae75837f8f8f10e26f7acf409c",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_enemy_captured_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "de51df65593706f82fbbebf7292ab5a7b746165a0bd571e68920cc83aeadb40811544d16b4f134dd42a1aa2141a3554ef2bcb91279706f0816792900cecdc520",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_enemy_captured_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "859abe49b2e1d740c3e1d3a1d481b5d30382615d24d291ae81f68a1d5963946c3ae7f53003376599bcfc966c67f8c447ff4f1b0682db20536d6ee84f100f1430",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_enemy_flag_dropped_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "b9035d202057a8e277f8cac22c8e94160abef54fb7f11f9afde6f4813b4a443444bf7c1e5d3c69aad647a6eb1f8218435753a6e1beefa0be7155e38760fe0257",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_enemy_flag_dropped_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "97ab31e27c651bc543c3af7f313e4319cf42b42973c413fa5e7be954d0cfbf98e8a6a7df5fdee174f0b0d91f2a5a10226926a9905ced7fe84078ef5937a0e462",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_enemy_flag_dropped_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "a487db74a1da7f92a59ee20d2bb8e0d2ad6847ae01d3b72d4d34569971636202b733f0a8d0acb72a806187bdaacaeca4cc9de034cfcd8f24f25687131ff547e6",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_enemy_flag_returned_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "6ca6e7629e8361f53916430ea42b95a0719fdd02fa9551abfedac71316321f440cc58ebd7109d2769734830cb2d85f64baf0166ad6a37f01adcb3efd19a87c06",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_enemy_flag_returned_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "27a575b842cd7eb887506607ed2acba2138e3cb075f118b51940bbf66ddbfa11f2ec90bf25ca88dbea2a326c09d32809abf92997929b9807f0bcac2e8e807050",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_enemy_flag_returned_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "e692dc65838ad15c8e3d3c8e96f3d8bbcd1a155d15eca1c55eee938b788627c3ab4af893164429dc769674ad99b211c8a25469a8679ee465701d99ce96fc03be",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_enemy_flag_taken_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "e7542a245c85154b8652fb6ae27941afc3cef341895751436ea9e1e62e43f686bc70d9c90a0f95f8939fd2173a5b8bf448fead99a358bc9f70af339b729434af",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_enemy_flag_taken_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "a8bebbfda793ace2fe80d65d41a67de8ca9a20b7175d9d1a1fb9f892e5a690208ab30af48f09da4201fa25a1ceb25393ac9f8037298395fa0e51fff6f2f4b060",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_enemy_flag_taken_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "fba67ac2a4e57e33c29a88778753089a3632066d24823e61881cb6c65379d850ac8f3a3ea18b85eb8fa945773440c868db4b7ce9375d3da0f19a24209fa69c74",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_enemy_needs_1_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "f4b34a17a9870787a62fc3737f01b3eef884b2d615bdbdab8e8a1d9b18c7a3c9377acba7d423abd33e177b1d135ca9343a7bee004907a6d762ad68144e6467a2",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_enemy_needs_1_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "ed3030ef7df6de63be45d8b15e3472b1e80739d68e2388fc6652864d6fc6e35804efe291fc88794b4745c7893e31519b64a658f7b4f3126832d5d4b006829a4f",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_enemy_needs_1_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "7eb82d7e88385838dde7cdba3780d9a76b12ec7cce92584d992f9d5980ed11d3594cbd192bb435ef914a6000114bd32380c93518e7f2026758784db2ab689133",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_enemy_needs_2_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "271cc23cea326b38c38cbbdc8c582ca123f7f07e6841b397898a2f324f00b36756b95c34a1a6f1abe9986268dd22cf70b3ce1ed73e0d3e920f6a934ea73339f5",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_enemy_needs_2_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "644f0393e545e08a9a37e56774f42d3c2043890d2dfad414f61bcb13838c00bed6f73e670e6da0301b80b04ca63bb904f42a083228c730f11e781c09e67cbde2",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_enemy_needs_2_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "45caee5cd0d970d1b4893511d8ed074d3d3e5b0eb868d5975968aca2842dd3833539a03c568d70884e72334e0680538ef79c931cd36c5eec6f52a53aaca88f70",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_enemy_needs_3_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "0d3c88cb4b98027766f083e4d4c8e919b3481b5b8004de85ff30233587fbe7e17e7882d78641235344c536d0deb572475e84b484ed3aed2268b449fdb4841bff",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_enemy_needs_3_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "7517bb46bc81396c0bec5f2ba5dc2a2b281574b382dd85f0ea114a86209daf0996e773b4ac770f2d1d776ed43393036797c4573c88ad3e6237c52875166ee80b",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_enemy_needs_3_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "633cceb37b9cb7640357a5f59b32970d799a851fee62e390ad90d5e7ae66c00a43d399adb23ca50165d658b3402a27e342e307bce34c0c115e868e154c3212dd",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_lead_lost_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "15f3a8fced439901c40f918fe1436a54fdc98f24a0b4ef580c7eb9a799f60dbe47251bd349c0bf90c2d972f9e62347357df3f395114727377b63914387eacacf",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_lead_lost_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "0c0f7baafbb8d158272f53e121d4c3c68cc1c6f6ad51f444d6a664579a2615ef75e5c1084ba01c3194813b1afd73ca3e9c4d9e5af2e7ffb42570d1593c447982",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_lead_lost_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "a81258ed16291c7a686300b5d47934972ec8b95419039bd3da7bf0f9f9f6343443c2942a813c1656fb68823d28382a06e8411427789aab44565d85d8f464639d",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_lead_taken_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "5215f03daa12a3a283c499911c82df84eadc69818b289e0d731e8a683158610d4a68db9a33b81d040c8c9cc45d6397ac5e63409763588a261034fc7b5a9ea96b",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_lead_taken_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "23e3aba9672d17bdf8a26089a32ef9a30a1d294ae10d507ea64e5b81518c8bb31314f7e7d308026441dae1adc16bbad89b377abcd2b57d480726770913fc70b1",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_lead_taken_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "020301274ce20ba04d95c36d1ea668ac907caafe5d5eabc4eaa1faa1b332b88ce7b1665379ae3c2668a47e57d2df815c0590dda62c0fc35268b2c81f21e1dd35",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_match_start_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "c36073b9996a32feb716a04039b241a4c002a5dd0cce0dc39468ab7b7c59bcb5d9a47d3918e2a1e0e23904783692035500c5ea23eb7f1d817c31bf4fbf63b73e",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_match_start_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "e25c61ef74216dfa1e59bd508a28b7210715a78d6f6ee6f478e32f8f84ec25942b0b210832d89faac9dde1a155a8f375ff1fe28b239f4079b2b0b9e6d2bc61d7",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_match_start_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "30bf37b557be1d5300f0f5f02b315472b4c3dbd7f09e6fd39d3a505573a402e9316b3773e0e81c976bdb274b9d1dbebecef38e8b3e057a72aaaa011aef868114",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_our_flag_dropped_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "a89d4f0228571ca512265ef7300a13d4e259ab058ce200224fffc9430b23595c71d6c0a839229b76940ddb107fa49697fd392bdc6cb10b04546390861b66e4ab",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_our_flag_dropped_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "bc9e2b18824df306c9aa308d9d88fd2a949e61d4b59740c1471c24e3cd4cce027b40fd008085f17c9edce5daa3c76cf8e3922e2c907230570bd97b50b937a9c2",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_our_flag_dropped_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "8b9446e40949e51aaf82f5df770d16f3ad26571a076ac4d44960791a1b32fbada8c45425d8763317a480762ef39f173b8747604e3fe2394dc1932624f8b93605",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_our_flag_returned_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "9e457bd72deea5bee5ad382f77e2c8e0264a0b41af0e2e39a58bd468372c979364f0eb73f480cf3e3289ba2177c6d99df0a481d1c8f03d7acc40e7dbe646b91a",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_our_flag_returned_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "e8e449889a1f765069a7e51ac27c1b141907078607ac390be8d6e0f40cebf69e49a8d551d9acf446bb6438e11ee99bbeb5f90c2fb3126df31eea2e0f883e0829",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_our_flag_returned_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "96001772278d494b116203a39293ae66fd35b7d5eb3756ee5eea9bc65e6d486bfbaf46edef7edc59948e49771c86e5e8d54381857b467d8a9572d9d5850490ef",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_our_flag_taken_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "46b21593f70f54319fc7753e29b29ec1fb6e9d96edce926ab5d41d50360642b420b4ba160cdfb90d128ec6dbca4ab07c14958f609e8cb94a5bbf9171e0ec8ac2",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_our_flag_taken_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "670f9f706b3cbe0b96437029775f18b4b03ce4c5d9486c981d0895285c2d4d119dff6188655716123b71aff70918a14db6f43e690323485a86092e8986469cdf",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_our_flag_taken_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "8a6c6c7fddaf67226b2ab844d9ed468da23805a09a65f99b6afc5b6e32f3b2a0a812a276085f1a381eae907427598cc7305c5faec2ff1a230c5de0291d4d831c",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_our_flag_taken_vs_agatha_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "1c187bfeeddb1f479fd41543da9de0bd333a0d0d7bd15a8b769b258426a4a81839d131377c75059324ca766f02385db3037302bb02d92b08e7233d85b1abc54e",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_our_flag_taken_vs_agatha_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "f9661e178345cd44c9660598a63db85404060a203bcb09df134575bf8d344187145b80568096c3ddc2412faba0d8afc12d0e10d8bf88900473c210f0cedbe545",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_our_flag_taken_vs_agatha_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "b20fc5dc868971f8b94173276ecb0d50d7a482579f13c4243f812c4595f40377d1ca1b7424bd2aa127819cd4ceb1a702c8807dbc68ae780cd7271f7e1c21a225",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_our_flag_taken_vs_tenosia_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "c4f2c9236ba89c254ab5dfb74953606816d1fcdaee1ae7b9e2fe291f8df627fab27b34473529f039a0611c5ea6dc9b44eb959d2744f66aa168bf4024ae7d79ec",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_our_flag_taken_vs_tenosia_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "64e3a95b46e0119b30b4038ba1238a79348a320951ec0220d42acc1ef074a7c616e174af5d55ae8543270a791c72f04072651b13b466b14b2a0c13dd24c73749",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_our_flag_taken_vs_tenosia_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "55abf195f7044b6da58fd3e9cb41da5ff0b7c6bce67f7b6f74dcd87eb7c40e816302b8f498e96f3070de21be775f034700cc0d4ad9b6e8844b7a71517f43c203",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_scores_tied_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "152771883182bb5a854dbb716a8985121b3279e6368151362b8cf1400f4e087c33389ae78edae31c64b8e06a54937c1ab7066a284216c74e7f0f233e63ced3cf",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_scores_tied_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "559092de456c19960865a4cb5d010df9547bd98a56927ff43eba7c5e61af88f41b4ec8f7a9a45cc32e8b80c0e78abb902addd06a9ee544120d675f72a2f15712",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_scores_tied_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "d514095a7c43fa4f4b29951200e395132602a16d5e37ea468ceb993826af696de34252b10c56582cdbd8b200b4142479e45d4cbf4fbe9c77851b1180fea77ae5",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_sudden_death_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "7d651790f4c4eaee56e65c740eac3eb38d5d3b29bbbc19b00c00c7bc0fd226958f0de8d69f5f471496987024eb64e4b09ae1976ac4a6650dc993f3f97f631c74",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_sudden_death_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "f4620e2e9446a3a4abe905c4c5cf3c593317f15a3882272be75db5f14476c6cb244e08846c83a0014302950fd8753d29e16409d1523a2a16ccdd2dce47d17192",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_sudden_death_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "4f9cf41d787cca630819dedbd3124b1eabb4a2501ca1b06e0df655f2235b7175d49c4486bc3847db0e4bd37d345675db56c76da997a13bccd31b9586e4e49139",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_time_low_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "ebcf6da4f4d27f77311347a4696514b33a3fd5918069a5f2f6eb04d0a5bc832dc96d16ab34303f4ca7f2f4256d2f0ab42623bf8517717199216e77234e45d1f2",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_time_low_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "a09cd15f924443b4050d458cea9028ceb15bfa937edfdd4964033ba95878b690498c121dbaa458b771ef9ddc8f9fcb21ba46a70f49f3c2835901ce352f1f8bc7",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_time_low_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "d4a7eb56ee4f5ac0ecef9c1b8d4e93486763e84edec87dee8475aef22e08d7604bf6f4d57c96564facf23778151fb50a5e5ac896635df15b4c2b615071972c98",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_victory_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "2634dab6658f7780dbdde17eb2ad6bbf3beac06129d35efca1acaff9888503519fa5300182a465c29a977b2f0657f5eb842dab5faa10da71af9b63f6d3679a35",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_victory_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "20002a23a9cab2e900efeaabb95a5bb805cd180bb35259a0bef47a4e8308222d47448fa71a3fff51101e90d18ecbbfab4ea72c39fda466fd894d04905caa5e29",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_victory_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "bda90f54c38c574be0cf56abfd0c1410c2687598ff982498722d11baeb070093acfa5b23aec2ea042d84f67298f13d2cee691a17fc929f1edd86a48ceebc5571",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_we_captured_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "308a6707d2b9b7857a26a4cba13718e13896886508a636d512a7a27874a56c72efaa523ef0d5d0bd9a430931c50d3dd55a97387c40a549db4b73f52b2e3c7724",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_we_captured_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "db7bed31b48096893be37d7bc647fd32b77a9a9b391ca00885f4aeb8500298df83ef404e67f9fd5a7d9f7ecba03cfc83ca01cfe3c57317b61153e8d2f0109b54",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_we_captured_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "9f79d71a5b0738268d3f36de22a95e43c5c7948c49c9fe514aa179fd6fcbce24d21879fefb0dc66e5f63a860b147476a5e6da3d7d691b8447eec0951b5860ae6",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_we_captured_vs_agatha_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "03e9e4d448685ff398738391eebad75ec2fffe913dc9483e616b69cdcdaaadf0087d1c6d5437020915606f474a3fe49af04e49f12b4b2eeaaf815d52dc52fc8d",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_we_captured_vs_agatha_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "1091099b7afd6904fad44a3778e97c5d0b7993e060302b4be1076916785244921d2f1dab3d6118329c61a86ccc28616ca39331eec3ceaeda9bbbb8f7da050fd7",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_we_captured_vs_agatha_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "2275e2e40e268201bb80fcf37e9703b9347f77a19adca0b42cb983d6faa41b339ac6dffb30880146970450c515f6ca32b106cb1b01605eda8672dde8ba6cd5db",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_we_captured_vs_tenosia_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "e41847b41ed316314036137bc89531a2b00249a91853cd615bbac78ea49111fed3465cc13b9902b1a4e136597bb7567ea12a113fcd193b41268ea65517fa6d13",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_we_captured_vs_tenosia_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "68d9949545b8209864c191190bfa159facca9cbe53b31de88715d2cc7e0335e17e920a9e432e2ede2bbb88c4202b988967c0a677f3cf2d2fea45b4c2901f35a7",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_we_captured_vs_tenosia_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "62e5be66cc554637c28aff849cbef6846789a1cf3629988626a6354d753f7d57a042e2f95eed1ed246be875bf1e95689d9fd78302d24edcddeae4c6a38882b36",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_we_need_1_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "5ab0d5ff831f0321fef6fa79bc9f9072283f9b35510c6a69d4b2ee855d188f296bc9b4bb6a21c98275e96fdd9a9c19ce77b97e39ade1548cc09e34a261182731",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_we_need_1_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "c2f998c335e57549d3a9315187139e4b20925a0f57e5fad38343c1e41f10babe3e9bf4ea119425f10f3bcca2e3dcd5fb6171472c62f60e8583e8803e58c2310c",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_we_need_1_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "1ee3e3ae610ea5373d33160ae18a167c6349f2487520fe5f639d35a5fb7fe0047a9af82dd008e2dd06462ec49b3faa1e361a4d4e1d34bc7cfc55f7d85be1ff7b",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_we_need_2_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "cf9f84f93ec49879dde597053f56346a878e1da8103fe75b78300bc99a6f456886e1212f287a3bddc04432602bab7883a57812a31dfe66e470d58237eda76ea8",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_we_need_2_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "899657a385e382762640a9e1f17a0b56fc1962373b79338412caf16e7ae48f543f05c7e8bca671fb21af76b2bc8e225c01c25166188da450749dd0aab5de8b5b",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_we_need_2_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "3dd16e2fa7f3dde9a8f06d62fc08ddd024cf1e52bea1077803c0fc0d618aa24070320b1d861d2ecd3d73bbe513b35fd077545132725f8a67c4989a0770b4ab4e",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_we_need_3_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "ae3c0124388a2949e2915ec6e2a8628bb90f17189aeec05f6c03c2285a15cde754dd42eeef4b90012accfd655b6c2e2000e786f8d22f34ce129a50ccb78fa2f5",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_we_need_3_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "41d89c4840373d7d3d8cb7b87438ad76166a8c15c13dd2aabdeddbdf7712459def6688391992a81feaaf81a0d3061a8feb94118c58550ea59d0e2817bc921522",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Mason/mason_we_need_3_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "0dc682b94a94a822e0dac73f03d8f637a71a85212e5e090aa75e6c99f409e3b83ba7d7870aa8b6591be49fa454d5e934d532063078853fcb6e8cb99e4f7d7de9",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_both_flags_taken_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "cd9b56c3f78d2427ba91853cd78f0bd5e7c032e6b3363709831f7853a5438457c680decccc6e831a2cb97bbd74ce92f8465eb4750aeebe0c3fce18cab4ebf025",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_both_flags_taken_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "e06756a878e97b2cefe1b057ffe2fb7e40e238a6df89c7cb036c1f0131c7d0ea34e99ff57b6a9937e4f4646ceedb1082e6dad2039ea68c29cd7c5dd65f6b0f57",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_both_flags_taken_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "a6ed17f5dda742330f70d0e1c18102d5ed83b6cea3eab28b1e539568bfdbdb199784453e6e8047faafb5b10167b99770c7f63fcb7dec640bfd492accc15e54af",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_carrier_near_base_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "53d4e5920a3a1f3177be32365086dffab40500d454ce5d5dfab2cb59b715b08e650a1b294ad145c1e8a609cec9653a8341857b4a591ae4f69033c5d37d6992e1",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_carrier_near_base_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "25dc0ca1c27bba83fd83a7769b79d9bb7c21dfd4165fc29c3f49321f8de06041d7212bb1769308380ffdf8b3b9c19746f69a5dfbcb7df71bd037c3cfd058549a",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_carrier_near_base_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "a4e7e4cd459001409d8f7e88c203111ebd9667f40eed93fefb62a15f5fdcc03538690fe25197174740d1fb319739651a1062b94d6da181c3f034378dedc66202",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_defeat_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "47107d963d383e164805ecb88ec0e903f0dc3bb806ede2fc43e59503f3697f6ba05600ac898b4a8eaa2215769b5fb7ef5df4e4f130105cae478f7f778f7f83cd",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_defeat_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "6d0e4e18af5f7034dbe8f66104305ef529f3e23139f89d4a2fb189a72efea2e0504306e8ee48905a29a5258c63d670f33fe8ddc3c4dc72915e9ded5683bea607",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_defeat_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "c8382f458c5fbf97277d7c40b7062e15911bacac4cee58f6898d4dffe257cff951ee96a88a574b3d29314edd17c10be8bce11f077eb70b2b86e8c37ff67403fe",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_enemy_captured_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "5db4e596a7c5d58d36f44aeb067fe462cfac29c16716b216c65ad988cb7b67e3eec3fc29e1f4065ab86d6da4d3d11b83bca7fa0569f5d7e2a93b43f270986601",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_enemy_captured_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "5f7fcf8048cee261e38d8526a3115b5d8e43f6a081d681ed6dff153debf2a91fdbc9f9b805b4914f024c4b00b6d4e5722d4411d64620f781efcc989c7499ccf3",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_enemy_captured_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "1915469e64c4e652544584ae6d2cc3ea64b68e161caefb563a08ebffa60d863182de5c5b371557a138ce78ed5472f872695ef690b1be6e583a176933ac3dc67a",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_enemy_flag_dropped_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "f1e0bcd5ce121c74aea26d470d00cabf61c4c2733c8e763f90453c65c065e84c81ff3b4901fce19a59c90df62d19cdcb9faebe5ff3cdcb60a1d7e0580bdab30b",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_enemy_flag_dropped_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "e8f90233f777f0471ffe9d5d79f83c151ce946c64d7e37f9d6ccf7314f8f30bda9f30925bb77c7d4e8996d97f37c2cf8dadfb1b7a7a7420bc88ea584bece49ce",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_enemy_flag_dropped_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "75ecf3d8cd734276eebd944ff231b97fdb037f55c2c89952f07d543d8456f9fc2da90555f1b18ce23217197f1ca9328b73c358eec8c81c6f5ea541d1c8400bec",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_enemy_flag_returned_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "1a650d6aafe910ab3569af0b029f7f67d374c844f9b1c6400d9a29b18253ccd0fc64b111636785fa2ae5667f199305f7f71fa65ab2a57f55ff8ad860b915f8a3",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_enemy_flag_returned_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "f0c8739c926368368dcca25012dedee340b1831dac802c3b977fd7eedb2fbc5d9ff9173e7d4491e4bb39475b9b917f1009f8b3e9e948411122b278c6968dbfd4",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_enemy_flag_returned_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "6d3e60026d714bab1a3cb47b969dd3b9b59c55a3a4da5c7efc5a27a105f6b39a94a73497187aadbc9b453233ed77a6924b839b60c1f37c9c74db21822e144374",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_enemy_flag_taken_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "5e95e92c8d8f446f8c99fe8fec93b0e54d0f5f01c3f173e824e8745a2a1595c3a0b56a16b74dd734fa13dd8c9a58385e6bbf4a129e93706e2787f6c87671857a",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_enemy_flag_taken_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "344e7fce3f7b0dc7021f029c1b4864a7c06d37daf2c39c0541a2d6d6c6f02df1bb348d2d092ecf0ba1493bd4e237ccb351dc72e5161b0397bae6ce111ee664da",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_enemy_flag_taken_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "0c2e79a529e7a5cfa645f4ebbea60e1b02809aba9c69cd04a6d09f770e10d8cf3a60cc136583a1752307beb5aa4ab1a4c286156724352f494113d0019840b7d5",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_enemy_needs_1_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "905155054bf4b50532a632068a2702f72eb21c12a19a2557ff27160c9a305888a135c1d2c897acc64dfdbdfb84540096fad44659d9e6d43e35f23271d212d5c4",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_enemy_needs_1_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "9e04d42f9875dbf86c10ebc0dfecfea0bed26a67b7fe0056489ad49de79daf9d7e8aaa7aa7f542d8af5e4b5a40d2db71b8e911123985c24d375cf12a9786ceca",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_enemy_needs_1_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "f8407918dd2c763b79b089bfddddf6b6303c9349156d8f2b3eb6bde56aa6d103ba9fa97ce577ec4689037a522da66ea78fb689f3c36414d6b947d0bde1201780",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_enemy_needs_2_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "502bdd886411dff1287579c9c0103f524738de966827aeaf2457397cd734c51813316a997b5e53603e822ddae6b49ffc1081ea5f25f3eaa2295699554795fc62",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_enemy_needs_2_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "62c2bc5f443d460196717919819566ccd79e4e8f21959674fcec2a05d4c608e72679af7800075d66c86e3872d0f687d2c5dff665afaae07666ef26f81be5a237",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_enemy_needs_2_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "48dc817fc13dfa8ac27214aed5a547f1d4ea954b30d80a7b5a56f50a48c44ec95308a6e70455e0503c382561091deb52b29ff03245b641c81fe4547ce11ba617",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_enemy_needs_3_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "318eb7912af16cc967f753460f580c176632fc420444671fde81ee032c43e9289483ba6e65db4b187f45bbb1955303aa054c7176be7b00a2bb911e68ee33cad7",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_enemy_needs_3_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "1fe7ad8c9a098c48681a746855dc2356ed34b88b5a431b5ff5ca5e6d240a8efea80d4ca1c7de12f8b79b2a642f990156dbf7aa1990e6e01fccb5cb0d8dd82c2a",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_enemy_needs_3_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "e7b1018b3ceb5fd3f978fab4b658c747403c5ab6cb9f0d36f334c89144ae3b26903b02f93220f3e6996b820ae9369e86c7d6b2563b3c4187fe795af8ebe90c14",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_lead_lost_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "9e0399adac09b612392161b109cb9d36b388834179e96407d6c7043e15674d822f19599e32a257cf2b1b5505d68e5bbf4ec73698f8946daffa5de4da1892531f",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_lead_lost_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "9f7bf62b094a7f436474585b4eaf156e2f241afe04f2e809b516e3c424266d811f45e73dc9290aadffd8cc5952a3b021f4945e07fc865c4ddb41204768332679",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_lead_lost_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "6dd7d87d62b6af7934e263d627a51fc296cc4565fd430a1f0b7c5369f4d20ae7c835c5299816fd05366d7fe101a58f7305efa2ce9094ccad1422756464de8500",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_lead_taken_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "9f729ad70f0998723dd71baa1fc8aa8f16c8dbe7c21e133ca8a50b539048b2c1693455ace223c6b61aea69ba8300fa7ca8e80bb486ff60f5df39a7929c64f784",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_lead_taken_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "bdd39da7a8f8b21fee280b26ac4a24b37dbbd98fbe1a1332c075f1a8ec9cfbcec89d0d51d82836fd2b66b44c7022ac15deced5ba24119325d8d0087d39cb818c",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_lead_taken_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "192e2cacc9b43d1a4f2d58a37014b7b7a1525583217dca57583fae82773d690e8cd163b81ab3695cd1043e8839c17150069a92e0f6930192564f56a8ee553b9a",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_match_start_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "df1d7964e24b9efe4e918d44346f6ffbc12fe377d3cac07a8288242f11bb1a552d3bd79ae473616ddc97ee5558dd6d6c77421ec987f6d9b167d0af0a30ebe9d9",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_match_start_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "3858a73ae8fae99a1b92dd2204b7e63af1d5c0d4d48fca3e75f813e7152392c1a74edd46cb35c22dc0015efd36a24f929f1091d3aa9033f50e8939daaac20d7c",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_match_start_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "07fad1e7cd1ed2065a037853daa9df09e314c4cd78a57656940cb4a263b609fe74690d79b9b9ec67391372ed785b015a6ba9ace3f05bcd8b7585943aaed9ab6a",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_our_flag_dropped_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "575f46f3a40c66e1f6b9ee1bbc146388b9e63d164b90f8cdba6e4ae6545c32c59e25a2323ab6b5e2665b30b8ce915518c2a5528c497b5931f0ee7c86efce7c04",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_our_flag_dropped_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "86cf2a3bbc2d2a20bb797f4e1a517d8de7d36ea50c33575c8ccb64f3969eeb1fde820e303037d35dc1b4ea4a787111b1eb0cdce7d7264efeeb3c062823b4e933",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_our_flag_dropped_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "8ed9affb5734f6cb817e1cd24b1ad31a41b0c60e9add5b92021552335f02921899f265c71fe0f421ff7312a4f3c94cae2963c1e34f4fcb7a86b82c04b908fb03",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_our_flag_returned_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "86d0a57fc65677e08428126daeb5efc54573b9774e56a89db3563c72dfb01b7c8b8c63dd6165932517cec21363748fa4754e593b22a5e0c86e30f57683ca997c",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_our_flag_returned_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "7beebeb41a8e63bd52cb41d58ef6a73e140665480369e14ce9f08531e5203047f56f8f84b5fe6acdf046bb64fc6f9c92e397823840e0d1596ca186e100ef19c6",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_our_flag_returned_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "ad92d6ef0f883a9227a38a8dec1f4a4e39ca54353860775a8a0eb9c8e668d3b2e7016d4b1a67c6ae659661afc4139286e98e4712a3a99cd9d21164290365c609",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_our_flag_taken_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "cc9fca5f7704cd3740d2dcdd1280f24003288f6a4cef549b84a31bdee387ac9d956ff0ec084c2701bff93bdc04d686827506f5233f80791f21f07f84f6e16010",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_our_flag_taken_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "b423d577419fb77e7d264fc86b2690c514a2c30afdfb3b0b9ee6d69c1731461c204dee518e0d545880ebd1bc30ee9eb983d04aab7780fbb88e24a179231d2d95",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_our_flag_taken_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "85ee1c0539d72c22c67a0e0d3e57d5cde83d0beef792d3cb5480a7bd831110d0afed6183955dceb7efdf67b56255d24e960fc71626a6488ed71458a61f8379de",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_our_flag_taken_vs_agatha_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "8d7fadfb965a7129d7d10b5ddaf9e86e76463af26cfde4b27abbf9ed8c5087ddc0236492dee5dd07cda33d1bea85fb8c8cf798e7019618ea97689840e363dc84",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_our_flag_taken_vs_agatha_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "12df82fccbe131e0e24ad674b23ce6f0a7048f71de86118e630f3283451c4974c184502113ddef70e4b78afdbe66fc1faa67b2d5dca54517fa9e216d16a9907d",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_our_flag_taken_vs_agatha_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "87304b72d07e2fca150a8579128733c52ac5c89aeb8e9ca530ce2a846d53a3cec9132e13d376f6a0a6a7d70129e585016be609d4decc24745dcf54a9aae9432f",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_our_flag_taken_vs_mason_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "094b09fb009f89e8c9c4c7a2ec3a8a056393c38d2acf4855e5f17b1d2ec734232359c5f5b9f1fd4e6de484b223e085fce8ba40df2df18c67b6a42ffa7a58a121",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_our_flag_taken_vs_mason_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "ca67205b652d87fdb0bc58b5091994d2fe4b2f85a3793b9787e56ec804d30fc4ff1e8b7b8cd36abd4a56c139e63cc7915266a7bf0cee2c5ee5878ed6b7ae54dc",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_our_flag_taken_vs_mason_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "59c5f513e461f247e32b0b8efb0a71427ad2a3803bc751ae01b17b41f94e8a9f882f398c2e4b07b6aca477da3e83c1f885046f5364e986d7308ac0c19a096e5e",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_scores_tied_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "7c918e09e71374ef5485feb512f4e01e01d2f624f4981784c9e0681bae6b17e9ff16dfe04a49bda409522063d25c1b31ec701225c392109892c825914b1ed8dc",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_scores_tied_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "e3c9763ed9da8f7016540bde848eca1485bd5884aceae3907f8223d34e0473d148583686971732f748bc59c0e145ce4de7d268bc2ea1c9202f62bc054aff7a85",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_scores_tied_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "b559f2d50ab78f88d94b1b21692a8acc18eec843e01579f83f23089b88095ec89242cf7bc5a50eba5c3a0d14f5135e63e1bee34de4311d3a9c5f776a725ab5f5",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_sudden_death_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "27d368ddbed5a6fac5411765053ed6050268e6ce6bd9fd6c4683b71958b5949c009eb2c9d91b7895a9fbec91e5c0622b7b6abcaa987ed0746f7fc9694a751acd",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_sudden_death_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "6987a7b62fb2bef7cfacf3fbfd9825c4aa39c816e654a80f03bacf957d21b98b0d7b81742852eb42ffff00c55b77397481c06929dfc60d15c56260017d8e34b4",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_sudden_death_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "fe6511c31bd403ab63b04b400ce7b056bde945a91de323cae95a10204df9b0db4489c17e7f3fda0d48104423400fa2aeb20b09425317d10ff3662059c16bb56c",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_time_low_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "2687bff6ffb91e5c7535078b0e6679ea7fdaa74b3b3c23eab1e5c6e899e1c3adf718257844bffcb6f220d0270be0754193a2db02a9e4f7acb1ff10a976b8285e",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_time_low_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "6856f70f04abf6e58bef4e7d5ba544126779238a3e6c564a42aa530ada74f17188f5b1703fc9b664078c9bc5ece090cc30435d0f2f1cd87ed318acdbe863d861",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_time_low_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "15ee47275f6d9e07a64346303dae56f7a760b3cab383582074287972f3d69695c2e27ef3cca31c8812cf169ccd033ba3cac7b963b4b7a4d446117595a37f7f95",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_victory_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "923ea449a57ce9b784c43cf06fab61b867818d5b1d181139c26979f997bf81bb0844170423b1b0c66f2008056551d6ed1629e8985e0d29448fc0aff9340b65c8",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_victory_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "483b8de44a13ec7f7399534745f6067d0e561db0d9652fce4700d829dda1c5d8ec375ed7a908a7fc70746ac25a10e3c79ad79edc41b5fd8b0e3aa3ada15070ef",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_victory_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "8a9a980038e6aa1cdccc0632a3634a91c83272223e38947473dfbda2eccfc1cb388d18d2af89c745cf56abd309bb22ea3770e43b1e48866feadd9685d6997b9d",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_we_captured_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "80c7ba2026a349230ec4f92accf72f8fb25f275ae77a56f59df5ebac0d95c8bbdec4cf25c2969ef7332e48830ad0777dcf388025818b512bc70d969fda915ae1",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_we_captured_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "59d97cf700723188747d1e7f33181ab8ecdb52485294c3306aac879ba12b0a96e9450cde49438a2fc6d4ec7d222a14e6d888f71e1acf3313dfee1fca8985c382",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_we_captured_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "72918b5d4fda7470c104003f0d20be6c0579fc783a2b38c20f12de83536a88b0158c0691664933cb9dfcc174e4699c18b1ff6366806fc1e20d9714cb7a45ba1c",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_we_captured_vs_agatha_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "bb222bd5284c3c0989727ea40c5bf96068bfb0b1728bf7eaaae20bf3ead4462459e343b7c563a1419bd48aa5a5b7af4d0885a6fb518e91304157cfb6cc760614",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_we_captured_vs_agatha_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "14eac466a11e0b3f631dd35e42f54b81e0def8658b53c56019baa17fee563f6418cf485b13bb0eba6fb1e06875e503445c15db0243fb25d05237fcaa2efd05e9",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_we_captured_vs_agatha_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "a929143b8ffece0ffdc70a2f73b8000ed759e23c8bc87700f097aaa7113e6221aef7c5c99582b587200a9c02c76aacc3dcc37415c4989abfc6fd2f3187510d53",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_we_captured_vs_mason_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "3485b39a9aabe6ea79f19316a50b5ac79466e8cc85d49cf15ba5886bba649c97d4702640e1aca4361c61db5d315eb84420e4e1ba6fd7604707439ee01d2a4cc1",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_we_captured_vs_mason_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "8d8589cc1353361e8621e7f305cd16c0bc3953449238de2f3445431f078311a2f48d3643876a02ef35081c72cc04198cb009d06f8e602f2c5306b892662fcbef",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_we_captured_vs_mason_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "f15c6ececf0621a124fc8b5d974f7082294a9030d8828d68db664e8488773d47ee4ba2b0cc4ca720198812d382a729604385a5e6071907d72d101f74c8a35c93",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_we_need_1_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "bad070cd3963f7642d3db1628d3dbc6f72c08b9724e1fd4ef9c0a45f3fc3f810f2d6061442f53a07a46657f05e14b56ac8a704ee8ff7c0e0f3fa00e3621e9711",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_we_need_1_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "204f8a16ef55e27fc07a520bb72560024bb5e949fcce71945dc888d1c62c906f4c2bd34ba83fa1b3eff3f108a85439cad193bb165c7f40de992abe21b97599f6",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_we_need_1_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "27b5675fd18da8dfb9a8830336309f1bfdfa6bed11ee3af2fc08950f9a3e772c572cb3411948a698afe663bc1a1a95018336d6200b69d7eb9b6e9cd080492632",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_we_need_2_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "1577f25923893d77a2b3b6356d6e1ce74392903697d8b9b3249b34a5146edd0d34dda8820fbb8b8810a9ccab343d695d1b2bfd26691cc65cb7da2485783f5dd6",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_we_need_2_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "47c529ea7a7cae0227f36340c2eb0283daf91eccd6c36a27db2a98e5d8d7869379b991da2b53ee3974fb8a95889512bfdcce68ad18fd7ea1f7bdd21525161f78",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_we_need_2_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "9338674e50e10e5b26932533b64f7c117d318f978b58f0d460e0cd6067fea7b03caa977b09ec7900a581a0f2defd276fedb93d2be17153e3b0383d6074eca648",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_we_need_3_v1.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "f9bc79e751176a52f0edf3b157bc8d2368fdd0668a2c8e406cd3bb98dbfa5899a82aa8eb99b98107dbb5e224355f186da0b432064324e47d19dbe5fba45dc2af",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_we_need_3_v2.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "6b50c1248a6b7069b1ce54220ea4a8e36094d7e5253c2faa98ef88da786b6971234b5c80f7c2aff5a4ea307a0ce297eba29705ee4a6d2d2daea2f2d4e2b0bc4d",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/Tenosia/tenosia_we_need_3_v3.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "f9ec97ef532bd68ec796215960c68a66ee755ca20e5697541936eb57b385e085c0f6e5425480fb17e874fc0214d2617b056f0cabef0eff54560f1e6158cf3689",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/universfield-ground-impact-352053.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "c6b4c0a841fdc550fdb71f1f4f8399dc148bb69d1f2a183f22c7b10d552238209f49fe2d483bd385161c98743f9c7e7ba76592b626beecf5ccc2dd5d76d4ae5b",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/universfield-impact-cinematic-boom-02-487858.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "07e85c3fde3b1c9935f53c4284f6bb71de148ffb6d6430f5482dc508cca2857066e66160b49934fd946a35f8e5736e0fc74ed23d2297436b094f118ad880923c",
+                        "mod_name": null,
+                        "object_class": "SoundWave",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/VO/Sounds/universfield-impact-cinematic-boom-03-567239.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "505283fe6501402c79d2dce888e3f97885e3dcff13464879b87c3716c4f64ecedabd1c786bb4a86ed902ee62f4a3a5fea6c4f8bdca000b8969991e0f71854649",
+                        "mod_name": null,
+                        "object_class": "DA_MapGroupInfo_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/NihiCore_MapGroup.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "2754868364b1ef1159f80423d02ca6953bc88a5b8362f6eda57f56e76dbd665281e7066fcda81827f81fb33bef25adfb12bdc84a2d635c9bf5de92bba59dd201",
+                        "mod_name": null,
+                        "object_class": "DA_MapMarker_V2_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/NihiCore_MapMarker.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "a0157d8dd576d6634e16f0e24a4714d194ead66e513f84af13d57391a10cea8b9fa846a319f2c4cab17c8ee3a0ffe391899e6fd5682193dc7a32e010e8fea8be",
+                        "mod_name": null,
+                        "object_class": "DA_ModMarker_V2_C",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/NihiCore_ModMarker.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "02a9e228b3fd79827dff31f60849af638848b788e3b4a3b6cb695a973157cdfb8fb65c28eb01bf56b3d30ad98af583ea520a0ca61d9cc38828af26e15b965d2a",
+                        "mod_name": null,
+                        "object_class": "Actor",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/Shared/VO/VOAnnouncer.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "a03ba9be96b9894be2d3e9c582e55b7046d87c01389a7039f6556586ea5a100e82fee04398d21c7e38452a1188ebee28eed8dbfacd4d430e1f29dde94c9cb5a7",
+                        "mod_name": null,
+                        "object_class": "ActorComponent",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/Shared/VO/VOAnnouncerComponent.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "2a682f671902fcac8a165cda3cfeee9a5086e793e169e4e21d6c2857b472bface6d55277caf34407cb51e7fe1974e9ab31f5bb65e5b2339f23f8059f248b9279",
+                        "mod_name": null,
+                        "object_class": "UserDefinedStruct",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/Shared/VO/VOEventConfig.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "c861a4109c6da1c689592545e304aa0a091f9dd4afeea091a5534a6627c01ad3e361ac5d9ea9082479280a391c89a60dcf573f5313de9eaab98c6f08de1957b5",
+                        "mod_name": null,
+                        "object_class": "UserDefinedStruct",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/Shared/VO/VOLineRow.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "2f78755785210518b06a100633d0159a90a18c13cc75d76fb22d40a377597492813c48e3e8ef5943e77b5ec3de8820d3a2b100e360975387ebe80bdb3314ff21",
+                        "mod_name": null,
+                        "object_class": "BlueprintFunctionLibrary",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/Tools/Ingame/BPFL_MapHelpers.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "ca29cd2841b32922a9e1bccee6d20a0d4fe20351ab9234661f5c76c47b607c48bccafb53ba65d1470c0287dc8a12e63260d6c91f4cfa371265bba821442ed68b",
+                        "mod_name": null,
+                        "object_class": "Actor",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/Tools/Ingame/BPML_MapHelpers.uasset"
+                    }
+                ],
+                "blueprints": [],
+                "maps": [
+                    {
+                        "attacking_faction": "EFaction::Agatha",
+                        "class_path": null,
+                        "defending_faction": "EFaction::Mason",
+                        "game_mode": "CTF_Gamemode_C",
+                        "game_mode_type": "EGameModeType::CaptureTheFlag",
+                        "hash": "6d650d3c26068c43f3d30a903e6665a8572534d5ceb03a9a7ddb68f5f79c0b74c30afb879121251b1f4b2310a3308b6595bdda616b06b270f565a4a869b72062",
+                        "map_name": "CTF ExampleMaps",
+                        "object_class": "TBLLevelScriptActor",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Examples/CTF_ExampleMaps.umap"
+                    },
+                    {
+                        "attacking_faction": "EFaction::Agatha",
+                        "class_path": null,
+                        "defending_faction": "EFaction::Mason",
+                        "game_mode": "CTF_Gamemode_C",
+                        "game_mode_type": "EGameModeType::CaptureTheFlag",
+                        "hash": "a934b872a11352a53cd53e37f16a6391a1bc5987e19cb69cac46a79c3641944ae13277c7d99c174db2c07a8c2a9de06869cdcce3500e2fde229c2c4545a06b9d",
+                        "map_name": "{\"TableId\": \"/Game/Localization/StringTables_Uassets/ST_Map_Tavern_RudhelmHall.ST_Map_Tavern_RudhelmHall\", \"Key\": \"MapName\", \"SourceString\": \"Rudhelm Feast \", \"LocalizedString\": \"Rudhelm Feast \"}",
+                        "object_class": "TBLLevelScriptActor",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Examples/CTF_RudhelmHall.umap"
+                    },
+                    {
+                        "attacking_faction": "EFaction::Agatha",
+                        "class_path": null,
+                        "defending_faction": "EFaction::Mason",
+                        "game_mode": "CTF_Gamemode_C",
+                        "game_mode_type": "EGameModeType::CaptureTheFlag",
+                        "hash": "cf03d55068f0c7a94ae4bac9fe967db220c046306445e90da9ccd2132441f3b96ec4d114543df2a7b3b5325a8a13b4d9e9a15c2813aee3d50b3b703dce70cc1b",
+                        "map_name": "{\"TableId\": \"/Game/Localization/StringTables_Uassets/ST_Map_Tavern_RudhelmHall.ST_Map_Tavern_RudhelmHall\", \"Key\": \"MapName\", \"SourceString\": \"Rudhelm Feast \", \"LocalizedString\": \"Rudhelm Feast \"}",
+                        "object_class": "TBLLevelScriptActor",
+                        "path": "TBL/Content/Mods/AgMods/NihiCore/GameModes/CTF/Examples/CTF_RudhelmHall_2.umap"
+                    }
+                ],
+                "markers": [],
+                "replacements": []
+            },
+            "pak_file_name": "NihiCore.pak",
+            "release_date": "2026-12-13T22:01:58",
+            "release_notes_markdown": "Fixes client crash when re-traveling to a CTF map after waiting in main menu",
+            "tag": "v0.1.1"
+        },
         {
             "hash": "c661789227f76f7bdcde9123d0010ec4bf6464c62ec9179c4b8ea6e68c347756f62d759b1029ded73ad09271f4ee7d91030b1921d5826e6bb15e6ffbcc203e7b",
             "info": {
