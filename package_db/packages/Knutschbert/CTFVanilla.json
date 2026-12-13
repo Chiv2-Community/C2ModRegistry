@@ -5,7 +5,7 @@
         ],
         "dependencies": [
             {
-                "repo_url": "https://github.com/Knutschbert/CTFVanilla",
+                "repo_url": "https://github.com/Chiv2-Community/ArgonSDK-Mods",
                 "version": ">=0.1.0"
             },
             {
@@ -20,7 +20,7 @@
         ],
         "mod_dependencies": [
             {
-                "repo_url": "https://github.com/Knutschbert/CTFVanilla",
+                "repo_url": "https://github.com/Chiv2-Community/ArgonSDK-Mods",
                 "version": ">=0.1.0"
             },
             {
@@ -31,9 +31,206 @@
         "name": "CTFVanilla",
         "plugin_dependencies": [],
         "repo_url": "https://github.com/Knutschbert/CTFVanilla",
-        "version": "0.1.0"
+        "version": "0.1.1"
     },
     "releases": [
+        {
+            "hash": "d616582ce90027df6b38f0f3204bda5a72fbff0beb3791e8d817767606db57a24a3907e0224e64519c956e03a784cf979279f65019b2270fea6a6e2aa8684e8a",
+            "info": {
+                "authors": [
+                    "Knutschbert"
+                ],
+                "dependencies": [
+                    {
+                        "repo_url": "https://github.com/Chiv2-Community/ArgonSDK-Mods",
+                        "version": ">=0.1.0"
+                    },
+                    {
+                        "repo_url": "https://github.com/Knutschbert/NihiCore",
+                        "version": ">=0.1.0"
+                    }
+                ],
+                "description": "Chivalry 2 Maps reworked into CTF versions",
+                "icon_url": null,
+                "image_urls": [
+                    "https://github.com/user-attachments/assets/e8575be3-7af1-4700-b614-4274e65ed80d"
+                ],
+                "mod_dependencies": [
+                    {
+                        "repo_url": "https://github.com/Chiv2-Community/ArgonSDK-Mods",
+                        "version": ">=0.1.0"
+                    },
+                    {
+                        "repo_url": "https://github.com/Knutschbert/NihiCore",
+                        "version": ">=0.1.0"
+                    }
+                ],
+                "name": "CTFVanilla",
+                "plugin_dependencies": [],
+                "repo_url": "https://github.com/Knutschbert/CTFVanilla",
+                "version": "0.1.1"
+            },
+            "manifest": {
+                "arbitrary": [
+                    {
+                        "class_path": null,
+                        "hash": "c89299daa3ba4e6fe0189b7c0ed6bf6e1e3fe7b285ad6185153d3317ebafe3340aaa6e62b9e8cb9ed9980e4fd94f638df625635206ead95ad9bf18b33c0545ff",
+                        "mod_name": null,
+                        "object_class": "DA_MapMarker_V2_C",
+                        "path": "TBL/Content/Mods/AgMods/CTFVanilla/CTFVanilla_MapMarker.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "245c208df1807eb80a57c22d969cc8678ec50bb8e6db825a2561cd5462c4bbf17baf04da45693dcf654de57d9ad0c79974701c8ef2c89bf8d284227e9aaa935c",
+                        "mod_name": null,
+                        "object_class": "DA_ModMarker_V2_C",
+                        "path": "TBL/Content/Mods/AgMods/CTFVanilla/CTFVanilla_ModMarker.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "c7c197d73037fc46b5548b0d935113b0ddb790b1603dd1bce0cf4ff1612aa92dadfb559c6cf3642bb8608e2820314d1308cbd77539d20fb4a69e79ccd7d7aa61",
+                        "mod_name": null,
+                        "object_class": "MapBuildDataRegistry",
+                        "path": "TBL/Content/Mods/AgMods/CTFVanilla/Maps/Courtyard/CTF_Courtyard_BuiltData.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "0b9fc8e92f186df6ea161be41bc07cc117d8c47d4811c774ccd701641767a3a116586ba8adb7c47af16248fa846532f039c2b72ce6bd6e368d6c8b4ebb9aee5e",
+                        "mod_name": null,
+                        "object_class": "MapBuildDataRegistry",
+                        "path": "TBL/Content/Mods/AgMods/CTFVanilla/Maps/Darkforest/CTF_Darkforest_Wall_BuiltData.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "5d17fbe3f3370acb38ef180025ad2237ba6fa19af938bb729b47b85302ac9ca6c21b63ff47ab2336fd075cc5f8cf44545c7b6d02a5b37d2637bf7bb70f51c806",
+                        "mod_name": null,
+                        "object_class": "Actor",
+                        "path": "TBL/Content/Mods/AgMods/CTFVanilla/Maps/Darkforest/SM_CD_SiegeRamp_01.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "a58954917507beb9de76dcc52aecdf2ccb902fd8ae3d05714182f429da43a3cd451675736d476cf96598f4166547a2b69e3d7f0f26d1e6af15ca4354b2eba01a",
+                        "mod_name": null,
+                        "object_class": "MapBuildDataRegistry",
+                        "path": "TBL/Content/Mods/AgMods/CTFVanilla/Maps/FightingPit/CTF_FightingPit_BuiltData.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "7f425138e07e7045b59a1c63c6b6822e481be842bbf149f6ff8b0f069b392cd43068adc75a8e6cdfde3682522e3bfe4748ef33a62ef435f518a10b4f908533f5",
+                        "mod_name": null,
+                        "object_class": "MapBuildDataRegistry",
+                        "path": "TBL/Content/Mods/AgMods/CTFVanilla/Maps/FrozenLake/CTF_FrozenWreck_BuiltData.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "d3b63a566bd7f1c4e608cb9c85c813a5e15b19304a9567920f9de947847ba8772436b876f78ca7c636090cf3a660dfa7f732c954f8249dc28c964ae0e0e21af3",
+                        "mod_name": null,
+                        "object_class": "MapBuildDataRegistry",
+                        "path": "TBL/Content/Mods/AgMods/CTFVanilla/Maps/RudhelmSiege/CTF_RudhelmSiege_BuiltData.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "79feaaccb29c92360dc5c90a3c041a8239f28340cbcb87049a32d492117d60d6c90f82e5ffcb30fb5792206ef0f983b6f7e9bea005e582c19d35768b636f5b64",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/Mods/AgMods/CTFVanilla/Maps/Templates/ctf_template_img.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "8923fbf163fdcbe79b4ead1c686a969c1e4bc0e04b87fac0f05e55d7f8fd5b250da8698eeb5de1d9fed78df3668f35f6421ac064ebb1139aa1bc9fb84a77f7c8",
+                        "mod_name": null,
+                        "object_class": "MapBuildDataRegistry",
+                        "path": "TBL/Content/Mods/AgMods/CTFVanilla/Maps/TournamentGrounds/CTF_TournamentGrounds_BuiltData.uasset"
+                    }
+                ],
+                "blueprints": [],
+                "maps": [
+                    {
+                        "attacking_faction": "EFaction::Agatha",
+                        "class_path": null,
+                        "defending_faction": "EFaction::Mason",
+                        "game_mode": "CTF_Gamemode_C",
+                        "game_mode_type": "EGameModeType::CaptureTheFlag",
+                        "hash": "af5f0aa75398cb510c9356e150a66cbf235df483af975390a68336bb26197f8aa6a97203397a7cea5f2999f9cd4e7308059568e601e752659644e4c5934f0222",
+                        "map_name": "Courtyard",
+                        "object_class": "TBLLevelScriptActor",
+                        "path": "TBL/Content/Mods/AgMods/CTFVanilla/Maps/Courtyard/CTF_Courtyard.umap"
+                    },
+                    {
+                        "attacking_faction": "EFaction::Agatha",
+                        "class_path": null,
+                        "defending_faction": "EFaction::Mason",
+                        "game_mode": "CTF_Gamemode_C",
+                        "game_mode_type": "EGameModeType::CaptureTheFlag",
+                        "hash": "c8277ed57bc03374a7784bb7f8b2b665641f08492ffeb3daee403024d1f305e7baebf8654581515509eb13bd297271d2897544d55217d6c30d3071d844aa14e5",
+                        "map_name": "Darkforest Wall",
+                        "object_class": "TBLLevelScriptActor",
+                        "path": "TBL/Content/Mods/AgMods/CTFVanilla/Maps/Darkforest/CTF_Darkforest_Wall.umap"
+                    },
+                    {
+                        "attacking_faction": "EFaction::Agatha",
+                        "class_path": null,
+                        "defending_faction": "EFaction::Mason",
+                        "game_mode": "CTF_Gamemode_C",
+                        "game_mode_type": "EGameModeType::CaptureTheFlag",
+                        "hash": "e143101c9bb660b509b1a5e6c45a23d2dc3859e817c33bac30f7e3770a007e3bb80c4830addd85046ecb6c8be47633c7565f6e0281dc7cf0c0f92f0ae6833187",
+                        "map_name": "The Fighting Pit",
+                        "object_class": "TBLLevelScriptActor",
+                        "path": "TBL/Content/Mods/AgMods/CTFVanilla/Maps/FightingPit/CTF_FightingPit.umap"
+                    },
+                    {
+                        "attacking_faction": "EFaction::Mason",
+                        "class_path": null,
+                        "defending_faction": "EFaction::Agatha",
+                        "game_mode": "CTF_Gamemode_C",
+                        "game_mode_type": "EGameModeType::CaptureTheFlag",
+                        "hash": "8225ab57225e5a7e9f413c63d0f895562df2a22c87aeebb4962b495877f24372bb52debaf3ba90eeaa7740d032ae40285dbf6a2433352a842d587c1ea89e07bc",
+                        "map_name": "Ftozen Wreck",
+                        "object_class": "TBLLevelScriptActor",
+                        "path": "TBL/Content/Mods/AgMods/CTFVanilla/Maps/FrozenLake/CTF_FrozenWreck.umap"
+                    },
+                    {
+                        "attacking_faction": "EFaction::Agatha",
+                        "class_path": null,
+                        "defending_faction": "EFaction::Mason",
+                        "game_mode": "CTF_Gamemode_C",
+                        "game_mode_type": "EGameModeType::CaptureTheFlag",
+                        "hash": "8e6f88e0e954d0963394f2135845e9a92b0a1d85291204162335e42b93beeeee08ac5f0db49f1616e261c51f2b0b153c9702ff8220baa261fecd8b5766499151",
+                        "map_name": "The Grand Hippodrome of Askandir",
+                        "object_class": "TBLLevelScriptActor",
+                        "path": "TBL/Content/Mods/AgMods/CTFVanilla/Maps/Hippodrome/CTF_Hippodrome.umap"
+                    },
+                    {
+                        "attacking_faction": "EFaction::Agatha",
+                        "class_path": null,
+                        "defending_faction": "EFaction::Mason",
+                        "game_mode": "CTF_Gamemode_C",
+                        "game_mode_type": "EGameModeType::CaptureTheFlag",
+                        "hash": "9fb183983b453c27e977bd633831258c35c1ebf268d804d802d923dd5f60b0bb1214d8e6ca0d4238b34b6d09a42b9b63d22dc7cfcc2f7604f6c9cda2a88d6f36",
+                        "map_name": "The Siege of Rudhelm",
+                        "object_class": "TBLLevelScriptActor",
+                        "path": "TBL/Content/Mods/AgMods/CTFVanilla/Maps/RudhelmSiege/CTF_RudhelmSiege.umap"
+                    },
+                    {
+                        "attacking_faction": "EFaction::Agatha",
+                        "class_path": null,
+                        "defending_faction": "EFaction::Mason",
+                        "game_mode": "CTF_Gamemode_C",
+                        "game_mode_type": "EGameModeType::CaptureTheFlag",
+                        "hash": "b93cdad3e3f84ccc91f1d6dc76a46dfb0bcf2e37f7bae49689ce872eca0135e4d138640e5976a799b17f78132ff1a0047fbcb04d2b0d2bfcd823dc0a6470cf59",
+                        "map_name": "Tournament Grounds",
+                        "object_class": "TBLLevelScriptActor",
+                        "path": "TBL/Content/Mods/AgMods/CTFVanilla/Maps/TournamentGrounds/CTF_TournamentGrounds.umap"
+                    }
+                ],
+                "markers": [],
+                "replacements": []
+            },
+            "pak_file_name": "CTFVanilla.pak",
+            "release_date": "2026-12-13T19:15:31",
+            "release_notes_markdown": "Maps included in this release:\r\n- CTF_Courtyard\r\n- CTF_Darkforest_Wall\r\n- CTF_FightingPit\r\n- CTF_FrozenWreck\r\n- CTF_Hippodrome\r\n- CTF_RudhelmSiege\r\n- CTF_TournamentGrounds",
+            "tag": "v0.1.1"
+        },
         {
             "hash": "a8d56f7b0332ac9ae555cef3a7e51b1d91b0850967e300d2490d87d1c82762d1b49d29f3ed74443f41a91e0085e3ede95ad6cc1242000f51a9ab24019330e812",
             "info": {
