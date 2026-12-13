@@ -4,3 +4,4 @@ https://github.com/Knutschbert/BigNumbers
 https://github.com/Knutschbert/RuneForged
 https://github.com/Knutschbert/Hitboxes
 https://github.com/Knutschbert/NihiCore
+https://github.com/Knutschbert/CTFVanilla
