@@ -22,3 +22,4 @@ boltzed/FFA_Greenscreen
 rebelancap/Chiv2-Splitscreen
 boltzed/UIOverhaul
 Knutschbert/NihiCore
+Knutschbert/CTFVanilla
