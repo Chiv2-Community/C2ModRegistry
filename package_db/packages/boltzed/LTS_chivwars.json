@@ -1,0 +1,493 @@
+{
+    "latest_release_info": {
+        "authors": [
+            "boltzed"
+        ],
+        "dependencies": [],
+        "description": "A last team standing map set in deep space among starships and a real scan of the asteroid Bennu.",
+        "icon_url": null,
+        "image_urls": [],
+        "mod_dependencies": [],
+        "name": "LTS Chivwars",
+        "plugin_dependencies": [],
+        "repo_url": "https://github.com/boltzed/LTS_chivwars",
+        "version": "1.0.0"
+    },
+    "releases": [
+        {
+            "hash": "3cb5d621b15c10f8372791244b13eec028a1b17e459e3540b12525d998529c647a6cb01db7e3bc98e7a434e125c1296a229ebcf6a6d961ab46e2048346cbb735",
+            "info": {
+                "authors": [
+                    "boltzed"
+                ],
+                "dependencies": [],
+                "description": "A last team standing map set in deep space among starships and a real scan of the asteroid Bennu.",
+                "icon_url": null,
+                "image_urls": [],
+                "mod_dependencies": [],
+                "name": "LTS Chivwars",
+                "plugin_dependencies": [],
+                "repo_url": "https://github.com/boltzed/LTS_chivwars",
+                "version": "1.0.0"
+            },
+            "manifest": {
+                "arbitrary": [
+                    {
+                        "class_path": null,
+                        "hash": "a324e3948fc30352375dbdfb2afa9caf15bf6e373cc31a8f3756810e9bbd8e9079d61f6d072a81542df454e4a25623b25148f6c354c053165dfebbdfddd048e4",
+                        "mod_name": null,
+                        "object_class": "TextureCube",
+                        "path": "Engine/Content/MapTemplates/Sky/DaylightAmbientCubemap.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "23c0133355b88291409172d270158dbb821003108066f85590bc8bae76ca99855e59896ec48b01630e082bcea6ade6622234af237a503ee3d1f62addfd28db2f",
+                        "mod_name": null,
+                        "object_class": "Actor",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Blueprints/BP_SpaceshipFree1_NoInterior.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "af067a3ba46894af73e78eb57af0b2f025cb1f38f76d526e46a9bdc45ea04f2ca89526676917460caddcb10a1ce4547fca153426660a51d857a906f392bdae6b",
+                        "mod_name": null,
+                        "object_class": "Actor",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Blueprints/BP_SpaceshipFree2_NoInterior.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "cb79586d496fe670497329548e7ec5beafe80f94c6bb83b9b71a83289d136a6fd2fa753e3cd837687dc92a19129424efc5f9cc2f76b1a977d90bbbd977d63b56",
+                        "mod_name": null,
+                        "object_class": "Actor",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Blueprints/BP_SpaceshipFree3_NoInterior.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "36dbd9a426c91be4fdbe6d282ada1750e7068fad0a0b2b15f7a06829a7679c10a703045c293fddbb3d9fcafd8fe9aae3fab0a809cf7fb9b4c4fbea5bcb41e564",
+                        "mod_name": null,
+                        "object_class": "Actor",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Blueprints/BP_SpaceshipFree5_NoInterior.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "a7101ffdb1bf63b14e7e4a53b9e824b84f9ee728f868dd826332e17ec8552fc5592d74e31e5e4dffdfe3ec101389e7a66ee1309126181ea433dc17679fd45816",
+                        "mod_name": null,
+                        "object_class": "Material",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Maps/Asteroid/M_Bennu.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "480c124a4dbd4b4a242876e234da6ad6592ecf0f445a7302615f0c04efa3dabe30139cf7dfe736d5421a6036e7276f87af2c396ab9e92a1fc26b3c81a0137396",
+                        "mod_name": null,
+                        "object_class": "StaticMesh",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Maps/Asteroid/SM_Bennu.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "b3c6b4db3a2d87da2a8cbc478615d0b0cacb3cf3629ed7bbe6c889eb348252b2a1066184d0b8b5ee95883a79bf5209baeea2f30676481e6ee151dc5459b31234",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Maps/Asteroid/T_Bennu_D.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "2a35a13aa819c4fc6e94b4583f519804427beed4141da08c81147960321cc20f288b49d4472e41804175330fb98c1e1941eb1176e3e61d64e44bee7da1e5a5d1",
+                        "mod_name": null,
+                        "object_class": "Material",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Maps/Barrier/M_ShieldBarrier.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "c2a0329ec7d17842bc087d76108d5d678e688d7f47ff550ae3a7a1709c09297ba7e8e1b8410130429c0d11cedaacbac6075745939c17c672b47bd1fd8834e4ae",
+                        "mod_name": null,
+                        "object_class": "Material",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Materials/Bodies/M_Body02_Grey.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "5ba85328d87baf04f8a14ed4ee1c26c7fb3c83ee22444015801a0b91d144f112a6e72d1f293cc722c89a016906e79922a28ae2c3fa2307e4daa50567dcc8623c",
+                        "mod_name": null,
+                        "object_class": "Material",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Materials/Bodies/M_Body13_Grey.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "a4e6c1c20ec51ed69142c1c0bf2473d211d4c666910bca29b200ef64b5b43af6be660c51f21fecee28f6276ee64c8cca8da923984dc48e8cd7ef7cb60303e001",
+                        "mod_name": null,
+                        "object_class": "Material",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Materials/Cockpits/M_Cockpit03_Grey.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "09aa6234a9b581a125e9d00899f960973ced215501e837da5228caabd0bf1e6336323d78bdf114490a92aeab260ceb7ee8a184e2c98912af1d78edc612fb3ee5",
+                        "mod_name": null,
+                        "object_class": "Material",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Materials/Engines/M_Engine01_Grey.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "4860a41be595b96083425aabcb21516a37ce36805402671c225d185df16a1fe55d566d95faa65a333648f7cb27b92ed4da450cef19574be6075ceacd47da19ff",
+                        "mod_name": null,
+                        "object_class": "Material",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Materials/Engines/M_Thrusters_Blue.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "f7b56949d02791c3f5b94b43ad84e728b67b8d42931dd40bb107f60696c34dd63fd3c55cca016af397fc00ada99abccb592d5f7a1769e0d3f890972643145f32",
+                        "mod_name": null,
+                        "object_class": "Material",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Materials/Weapons/M_BigLauncher.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "66001f1845b03132bdfce4e7caba7a80fd5d5cbb19ad44592b6c7a878a1f8d3983aadee3d33a4aabe8aadaa59cd61a3efff5f11c8b158ae9582d3a8e4e41eaef",
+                        "mod_name": null,
+                        "object_class": "Material",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Materials/Weapons/M_Blaster.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "3994a3c11a67545c4665ce3e9112a680bf78d2a020de8eb354af97865bc81a90ec73c661aca92052e5660b8522898279bcdaf04ab4e20208e1bfb1a8e5d94848",
+                        "mod_name": null,
+                        "object_class": "Material",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Materials/Wings/Grey/M_Wing02_Grey.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "e99bb8bb2145c6fc83867676a1676e9dd0df8262d0c13d3fe42bad9c28f8deceea9c181c60d262db3c14f7b13f28892619d33e87ada93351255f02a1705f67e1",
+                        "mod_name": null,
+                        "object_class": "Material",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Materials/Wings/Grey/M_Wing06_Grey.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "d7228651b3b196e9e9b7854f67d322e03ff0ffbf3be38aed8f96651c1c0226e98eb31332d39933fc2c56125e167b9e984865aa26ba72f5e7d9778091c69ae591",
+                        "mod_name": null,
+                        "object_class": "StaticMesh",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Meshes/Cockpits/SM_Cockpit03.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "17d7e98e60d72b53fc23a9e58c389db3f44f9c848b8564bd9eaeadeeabe119d733a5a686b31d66be049ee397815ce4adb197abbc5876c670800535b2c13d52d8",
+                        "mod_name": null,
+                        "object_class": "StaticMesh",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Meshes/SM_BigLauncher.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "164ac6070ee2bfd44a656ae12b751926b15c78d00ee15743cef64064dce484628f4b55e3b42d2906744df73ef3ca4b4f8b68cd9cc5dc1d4cff526bb37f0d911c",
+                        "mod_name": null,
+                        "object_class": "StaticMesh",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Meshes/SM_Blaster.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "dcbe1e416d63e2274298ea115dca867f510de3728420fe7728ffde80c9c27561fa2796d32a339e20183b31dcde91d4e31481b52e8380aa31ca857986b2cfc15b",
+                        "mod_name": null,
+                        "object_class": "StaticMesh",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Meshes/SM_Body02.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "eb5db8afc66777aa5d996de41465281bd9b015183510fc623a5aa469e7a5b16097780f16a91fd0cc9a2c9c9130af1a02c881d045a875d8c2bc87fd4f2c074186",
+                        "mod_name": null,
+                        "object_class": "StaticMesh",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Meshes/SM_Body13.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "0ebabe46434fe82b11a89aef2eaa8d3db25f8e7a3effb9cd7f470e3c7de0701c5ca758a0505b7ce328843f62b972e0234435a962da407cec38c73e58eddd4011",
+                        "mod_name": null,
+                        "object_class": "StaticMesh",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Meshes/SM_Body13_Mirrored.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "717ce0777b1bbeb3ba03a83f963b24e79d21102533d3e7276e64c0246e53100443b6f77662f338ecc9925c8b78c76b3b18b29418fbf744a565f1f27f3a577356",
+                        "mod_name": null,
+                        "object_class": "StaticMesh",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Meshes/SM_Engine01.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "205695a47453bc2aba16826cba06e0d17fcfc19a85db1e9d44ba83372e5c8cc7a0af4888e0297f86ae526bc17fd25b79454378287cedca538ebdcaea1fbcbdce",
+                        "mod_name": null,
+                        "object_class": "StaticMesh",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Meshes/SM_Thruster01.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "8f0a073a0892907f62d95b4dd5ec2164bd9b57be51b4542883f884637b851c5bca531cfd4db7d73120f9acedb7730b291564bd892cced84423ecb2bab7a5fbdc",
+                        "mod_name": null,
+                        "object_class": "StaticMesh",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Meshes/SM_Wing02.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "4e05ac7b5374a6ded6868222abc8c4945ed5af777f2f19e09e83608727540bfc3452da5f57afac6b14b6604ebcdaf77894f67a2d6021b21bed9b5afc69b82081",
+                        "mod_name": null,
+                        "object_class": "StaticMesh",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Meshes/SM_Wing02_Mirrored.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "cd0ab7bd7c8730e4d42068e76cd220e79dea27c1b828e628fdf97dc61296630adc9bff45cec4b40a2b529f693a4db7b6ce4a362041a493b8bd480fa8651fb066",
+                        "mod_name": null,
+                        "object_class": "StaticMesh",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Meshes/SM_Wing06.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "bf42f6af988a36ac687d3fcf6b17ca16c2f862ee657f60e177066d15f5dae6590e46ca44fad821fa76c99b75c8313c928e7c3e35a624cd69254c0296ac7e6e34",
+                        "mod_name": null,
+                        "object_class": "StaticMesh",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Meshes/SM_Wing06_Mirrored.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "d54b88d8ed9d616ed1826dfd7c7c9bb688a177fa93eda30868569af662d506aa0bcff5a70c3bd7beb79900236530e2b905608eb9835d86117c3e7ad024561a68",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Bodies/Body02/T_MainBody02_AO_R_MT.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "f0afb12df2569b7b86427d3e00d06b0096123fcd5e21f48add852d8a230310ca513991fa3c517c055efdf6e5d422495136fed576cfa933d7c85cf8c15ff76715",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Bodies/Body02/T_MainBody02_Grey_BC.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "54a28916ea18b2d0cd22cfa4d3b5802f52b512f1b4b7ddc7747730878e3da2e61fb917120c695b5d469397783f7c82b313d494fb93bd29b282fe89c6fbbca372",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Bodies/Body02/T_MainBody02_N.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "47b0205cd8a3d0ef5f2f022388bc5f7961d24ef098f15913db8ab1ead5098cf0f86f239189066857489f78fc6d1b319b97d9f319bbb8c4a830b85d1a0f665595",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Bodies/Body13/T_MainBody13_AO_R_MT.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "76ef1f0355900c2801c11bf6f8c2660d450170ebbcd2dbe67fabb8576d8c9f3b21e58da989b89fa567a4f91eaa3dc3f19f908896c299112adbef6b08ab3bd0cd",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Bodies/Body13/T_MainBody13_Grey_BC.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "875b2eab2b51be99c64e8944d47b1d9c03b2db2ea2d99760bce0fa7ccda47e9b9631156b1c2a741dcca826511b018cf64c183d8d79976467be01bb7a8df0cd75",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Bodies/Body13/T_MainBody13_N.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "836d232f23dcb2574409a03bdc0882eada9334e0e10b8cf4b5ae7897fd5361016ce293fb6b5f33fdd5183da64a411a2ccc2f2729961e499319b3f4534273982f",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Cockpit/Cockpit03/T_Cockpit03_AO_R_MT.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "2c41afafdd1071368f470c6041b30750692eaeb37003107306746831d711e66b96cf1dac6f3f14aa6179a56f5cf7c6e2dd5eeea3113900c862aaf7d3c18b9b27",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Cockpit/Cockpit03/T_Cockpit03_E.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "237c1ec5c4fe1ed95917f6b013663658ba6098b130d3be8f5e17461bad088a3dab0b98a9f595167d32127a8dc6b536d8227c30d5347b4c55cc6f16aac2dbbf7e",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Cockpit/Cockpit03/T_Cockpit03_Grey_BC.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "ce41278c00745f69219795d9bc010fc4423cee98e67b86dfd90a1403c2fffa1394229d89d347e8943928af7f6862e294681ad62fa08008a3a3cd53284abc7686",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Cockpit/Cockpit03/T_Cockpit03_N.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "694dbf44fb2c75a57b3e93e1ed71ea42414ed108c98ecb8165388ade5f619906d775554ce3cef6e2a0ea8e9da9b5760c3c12d13092e60a8afc82c4cb76aba493",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Engines/T_Engine01_AO_R_MT.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "6417722fd1f22de2c2c42cc0c11f5f33d376242e020c3ad47b51f17a686759712f0e0c0fa9656134f1a748040bdae447b398bd06766912697996945206890882",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Engines/T_Engine01_Grey_BC.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "7e75d19f98f3a715c803e6dba74447ca67ea52a2cbe02e2507b8613441ec446a0a15d5befd759bfe82098810d09e8a76dc070f12846898362a6322d3959dfc83",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Engines/T_Engine01_N.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "5a61d483253ca53fe18514a5d57a2df76a0272a34c2bef70234f14a0e667dd7a7aed3a58b2702600bdc1a6ad5fa933d742fa1e08fd84cde33bafaf095c51a942",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Thrusters/T_Thrusters_AO_R_MT.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "d7fc6e4e74c2d47a00f9de3ad47f31cd77b5d591560826a96a7902386cc4cdbe4c2f34a9b967d795df5a443bde4c92db007a09ca6f0a758586c19bb6c2f7408f",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Thrusters/T_Thrusters_BC.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "c044355e21cc6d78d0b64c232794c3ccfa474533d3a8afe432d5cb2bc2badcac98d3fd4c8908a7400cf0c8a6248fddb610d0ca2b89402e234e8f8b07ef2232ad",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Thrusters/T_Thrusters_Blue_E.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "4f1c546872a4bf77c92a7bcdb75d3acaff4e51c1b23247aede3d0abeb6051a6f580bedfea82ecc93d6cd5527489b3a0064fcd993d90f27448ec5fab63c8c4e2e",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Thrusters/T_Thrusters_N.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "503ca1ba5c20f8377cfe160718eb6d85c51c938d6da329f72b0b7fc604f9cfea0a3d8e72e6907c0c92b05a6166209648915fbc256fb172825c7e246463ba65f7",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Weapons/BigLauncher/T_BigLauncher_AO_R_MT.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "0a981c06fc5e2cfb6261ad2c139dc001f7686a329ad238e40c11157fdd3176412f368eab666a5391e49d3567170db393e8c55057ccb41fb8140666de7a482cc1",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Weapons/BigLauncher/T_BigLauncher_BC.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "5b1d4089aa8e827f32858df4a7d7e584a096c1ecd6bd55c320585af6675e8e6f7f70e79c1a8763f93ff4a42e6a477904368450a1a4aa1f5dcb557a88f3d06c83",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Weapons/BigLauncher/T_BigLauncher_N.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "fcc9ac0e8401976166d5c1c65408b69f8d9bfa97632981f05d578795d7edc2787dd90e788cb8ffc23909a0945d5a67d21e11aebfd1a37f541f756b4444cb5a4b",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Weapons/Blaster/T_Blaster_AO_R_MT.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "88b553032e97b96addaf001662844bb7fc9c0c00540a6f8dc6ebf1a35824547dcce921be19fafcafeba7168604d171ad11ea8a2903abc93748a0e6fb5516736d",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Weapons/Blaster/T_Blaster_BC.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "38ea1ada4155b7e194a72136c893ee889045847fcc4a95dd79c036a3507c054eaf176ceb42599d981415b6b341477afc9ff0a816856066facabce0bcb3f48fe8",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Weapons/Blaster/T_Blaster_N.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "da8229a1a4c4308385a2f1643e1889c115d61d9b911bd367dfc68bc16178270390af1d81e29fe8d8c4f24e33f3f2167b4fec730ad3d6b1d653aa308698861557",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Wings/Wing02/T_Wing02_AO_R_MT.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "4fd4703d3b87fc186d78aa01642f2b8da328c4692fb7567f57f61d13d6787a1f90d6ef36e3c845df13b8b3a768ba5a8cd827ae802bd3fadc4949d5e90e0699ed",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Wings/Wing02/T_Wing02_Grey_BC.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "d844008faab243cdd72b161c7625e7bb9848f5a55f8a14a988e5b7a464f579b28340e0274c2b4bfec55c7f8450a79317279da5d622517719cd8b9b8dbe68caa3",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Wings/Wing02/T_Wing02_N.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "5b96e5f2e7624de78dcd93efb71620f0ccc8ff36766ed86d619f2a6d97c31700c18123a18dd22fb8a9782d339b1bfefe2534ccc43d2fb83f3fd91fefe013db91",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Wings/Wing06/T_Wing06_AO_R_MT.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "54dfde6cc3a5f052dccac34adea430c9cd37cd1ce7a04935d329fc9031e6e54370990a9589b8117e1a9abb9a028d015bb0ac67824b9696ac4edf8eaf3c0b56da",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Wings/Wing06/T_Wing06_Grey_BC.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "a508f4e1f03d8cea9a6d96f108c0ce4f62388bbce46ba7c55d6b86196fc36263847ebd322e6c6b1f5d16856983a1c2c60260f25e906dd2a8013b65f13e2e67eb",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/HiRezSpaceshipsFree/Textures/Wings/Wing06/T_Wing06_N.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "25022ebad5aa6f4ff12ac45e6d466a71c9478c39eaf88c97d972c68053921b303b34d81e8a5c4a424d3fe4094c8004c0752ca0e733a80a7bec70c4915a3c377c",
+                        "mod_name": null,
+                        "object_class": "LevelSequence",
+                        "path": "TBL/Content/Mods/ChivWars/LS_ChivWarsWarmup.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "f042fecbf0859e71b293fabccf4c7176148f6de5bf03f65d9df12ab625120872012ea1b6d71145f3964a9ba68ffa2049f070eb59fcbbad3bf109e9399e18fc01",
+                        "mod_name": null,
+                        "object_class": "DA_MapMarker_V2_C",
+                        "path": "TBL/Content/Mods/ChivWars/LoadingScreen/DA_ChivWars_MapMarker.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "98c672fe267570781cdc11152c55b294970365acf62788317b77a7e3cf29213462719e274210b9fa62c740bcc5b58d981582dc65a7f9112ecdfe9a7fd3c6c8d6",
+                        "mod_name": null,
+                        "object_class": "Texture2D",
+                        "path": "TBL/Content/Mods/ChivWars/LoadingScreen/T_ChivWars_Loading.uasset"
+                    }
+                ],
+                "blueprints": [],
+                "maps": [
+                    {
+                        "attacking_faction": "EFaction::Mason",
+                        "class_path": null,
+                        "defending_faction": "EFaction::Agatha",
+                        "game_mode": "LTSGameMode",
+                        "game_mode_type": "EGameModeType::LastTeamStanding",
+                        "hash": "db3e64faa55955f73b80783b742446aac8bcb736a053670dd3ac63d5d0c2e9abbe01616145f1b9134ae74bec51f4b86d6bad4a1bbb20ab9037c3f57be1dc3fad",
+                        "map_name": "Chivwars",
+                        "object_class": "TBLLevelScriptActor",
+                        "path": "TBL/Content/Mods/ChivWars/LTS_chivwars.umap"
+                    }
+                ],
+                "markers": [],
+                "replacements": []
+            },
+            "pak_file_name": "LTS_chivwars.pak",
+            "release_date": "2026-12-10T09:22:16",
+            "release_notes_markdown": null,
+            "tag": "v1.0.0"
+        }
+    ]
+}
