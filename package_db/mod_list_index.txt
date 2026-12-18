@@ -23,3 +23,4 @@ rebelancap/Chiv2-Splitscreen
 boltzed/UIOverhaul
 Knutschbert/NihiCore
 Knutschbert/CTFVanilla
+boltzed/LTS_chivwars
