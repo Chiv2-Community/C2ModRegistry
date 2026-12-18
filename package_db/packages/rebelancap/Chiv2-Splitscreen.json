@@ -10,7 +10,7 @@
                 "version": ">=0.2.2"
             }
         ],
-        "description": "Local splitscreen for 2 to 4 players on one PC.\n\nUsage: Play Offline, then click Splitscreen in the mod list. A gold highlight means it is enabled.\nTo change the player count, click Edit options, type ssplayers=3 (2 to 4) on its own line, then click Save preset. Saving is needed even for the Temporary preset.\nP1 can also change ssplayers in their options. Splitscreen keeps these settings for future sessions.\n\nGuide, bug reports and feature requests:\nhttps://github.com/rebelancap/Chiv2-Splitscreen",
+        "description": "Local splitscreen for 2 to 4 players on one PC.\n\nUsage: Play Offline, then click Splitscreen in the mod list. A gold highlight means it is enabled.\nTo change the player count, click Edit options, type ssplayers=3 (2 to 4) on its own line, then click Save preset. Saving is needed even for the Temporary preset.\nP1 can also change ssplayers in their options. Splitscreen keeps these settings for future sessions.\nEach player sets a handicap in their options; P1 also sets match rules for everyone.\n\nGuide, bug reports and feature requests:\nhttps://github.com/rebelancap/Chiv2-Splitscreen",
         "icon_url": null,
         "image_urls": [
             "https://raw.githubusercontent.com/rebelancap/Chiv2-Splitscreen/main/docs/screenshot.jpg"
@@ -24,9 +24,143 @@
         "name": "Splitscreen",
         "plugin_dependencies": [],
         "repo_url": "https://github.com/rebelancap/Chiv2-Splitscreen",
-        "version": "0.6.0"
+        "version": "0.6.5"
     },
     "releases": [
+        {
+            "hash": "8e519eb187a6e915eeace9cbe6642ce087d0401dc69c74c1d677234720e10d7a85314a0f2c3f41c2440ffeb20d19c69a6d54cf36e3a8a205a9574a75328c5bd0",
+            "info": {
+                "authors": [
+                    "rebelancap",
+                    "Nihi"
+                ],
+                "dependencies": [
+                    {
+                        "repo_url": "https://github.com/Chiv2-Community/Unchained-Mods",
+                        "version": ">=0.2.2"
+                    }
+                ],
+                "description": "Local splitscreen for 2 to 4 players on one PC.\n\nUsage: Play Offline, then click Splitscreen in the mod list. A gold highlight means it is enabled.\nTo change the player count, click Edit options, type ssplayers=3 (2 to 4) on its own line, then click Save preset. Saving is needed even for the Temporary preset.\nP1 can also change ssplayers in their options. Splitscreen keeps these settings for future sessions.\nEach player sets a handicap in their options; P1 also sets match rules for everyone.\n\nGuide, bug reports and feature requests:\nhttps://github.com/rebelancap/Chiv2-Splitscreen",
+                "icon_url": null,
+                "image_urls": [
+                    "https://raw.githubusercontent.com/rebelancap/Chiv2-Splitscreen/main/docs/screenshot.jpg"
+                ],
+                "mod_dependencies": [
+                    {
+                        "repo_url": "https://github.com/Chiv2-Community/Unchained-Mods",
+                        "version": ">=0.2.2"
+                    }
+                ],
+                "name": "Splitscreen",
+                "plugin_dependencies": [],
+                "repo_url": "https://github.com/rebelancap/Chiv2-Splitscreen",
+                "version": "0.6.5"
+            },
+            "manifest": {
+                "arbitrary": [
+                    {
+                        "class_path": null,
+                        "hash": "ea3955e1c89999fb2f90722301651da392a67181556cf01e4780efaf5fea2585651dcc90f9a6f65d3bb1bb20050b2936e0b7690c1521f90e9b5fe40704a5f929",
+                        "mod_name": null,
+                        "object_class": "ForceFeedbackEffect",
+                        "path": "TBL/Content/Mods/AgMods/Splitscreen/Addon_Marker.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "7ccea646efbbcaca9817982b0885e05e6edff885cfb7280f6d49a3d95001918cde8fff9ea4ad264ae997d6e5611f8fc1ec9d24c3e57bf16ad3b8336dfdedd7cc",
+                        "mod_name": null,
+                        "object_class": "Actor",
+                        "path": "TBL/Content/Mods/AgMods/Splitscreen/SS_BloodVolume.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "2c8041f3c2a35001471a0325d806276c4cb2d995069f5c697b233be9399ce554c439775c373cbfac073328a77b7c957b36a924ecda300673342afe8589b4a41e",
+                        "mod_name": null,
+                        "object_class": "SaveGame",
+                        "path": "TBL/Content/Mods/AgMods/Splitscreen/SS_Config.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "7f7576ed289380e6224edaf17e62bddf70e2c9890926696ae9a3c0df98baf88e766454284c3788dd28bcc4152ade4d21e08a0204fd39a9f866c13ad79156332d",
+                        "mod_name": null,
+                        "object_class": "UserWidget",
+                        "path": "TBL/Content/Mods/AgMods/Splitscreen/SS_OptionRow.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "3b98afb2c59a3ae78f5b9a225def23c59c5b1e258d649fcb410082bdfb691df5a5b0124ae467371ba47de4dd9ea510c9d32b38fd300297091c5dde1e2c2a18a5",
+                        "mod_name": null,
+                        "object_class": "SaveGame",
+                        "path": "TBL/Content/Mods/AgMods/Splitscreen/SS_Save.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "3d82b880ac1039c4437a06febbb53d2334993687d5549da320416646ae9a86742a008ab5f136cc4b3dbc58f8c50e7f0691d203130575c12752b4d5f1c8c794e7",
+                        "mod_name": null,
+                        "object_class": "Actor",
+                        "path": "TBL/Content/Mods/AgMods/Splitscreen/SS_WeaponClone.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "2722bfabd2d781fecd7017981659cf8a1ca4a6d451152430b412415c95bc95f884bedb491bda0dc0563f4e5f30462222fab8457db93b18db31cf76d8e298d82a",
+                        "mod_name": null,
+                        "object_class": "HUDWidget_C",
+                        "path": "TBL/Content/Mods/AgMods/Splitscreen/SplitHUDWidget.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "6d5ae1f8058141828d86c5b56f443c9a7518506ec12a937292842ffd10c4d5dfecece2cc1be5ee574cd23b37e5854c77bc6b8b4a0119dafc0436acfa56bd4d69",
+                        "mod_name": null,
+                        "object_class": "UserWidget",
+                        "path": "TBL/Content/Mods/AgMods/Splitscreen/SplitLoadoutScreen.uasset"
+                    },
+                    {
+                        "class_path": null,
+                        "hash": "c0e2ef11e13073e4bbbb29dad5e6b64577b2ee45a9b0d03e5c227fa940b4ae96913dbb4eb2d63ac1555ea07f38232bb17c9753124dee2bba84ed1655b876c7c2",
+                        "mod_name": null,
+                        "object_class": "Actor",
+                        "path": "TBL/Content/Mods/AgMods/Splitscreen/SplitscreenInputProxy.uasset"
+                    }
+                ],
+                "blueprints": [
+                    {
+                        "allow_on_frontend": false,
+                        "author": "rebelancap & Nihi",
+                        "class_path": "/Game/Mods/AgMods/Splitscreen/Splitscreen.Splitscreen_C",
+                        "enable_by_default": false,
+                        "hash": "d06e797428996439fc4a4c0a903a18070d3ea0c7d62a6cda9112edab4ee6733c0735e0f435502cf327e89d735ceff8068960cbf4689dc80df1cc736152cf01d5",
+                        "host_only": false,
+                        "is_client_side": false,
+                        "mod_description": "2-4 player splitscreen",
+                        "mod_name": "Splitscreen",
+                        "mod_repo_url": "https://github.com/rebelancap/Chiv2-Splitscreen",
+                        "object_class": "ArgonSDKModBase_C",
+                        "online_only": false,
+                        "path": "TBL/Content/Mods/AgMods/Splitscreen/Splitscreen.uasset",
+                        "show_in_gui": null,
+                        "silent_load": false,
+                        "version": "0.6.5"
+                    }
+                ],
+                "maps": [],
+                "markers": [
+                    {
+                        "associated_blueprints": [
+                            "TBL/Content/Mods/AgMods/Splitscreen/Splitscreen.uasset"
+                        ],
+                        "class_path": null,
+                        "hash": "89a43e468957f6edb3d15f5dbbae92791d29996f5db032ae5d018b496ee30d512c4fe6059b0059cc1febe9379d48d6a607c0f4e1d0151b8e55a86207fe78ac63",
+                        "object_class": "DA_ModMarker_C",
+                        "path": "TBL/Content/Mods/AgMods/Splitscreen/ModMarker.uasset"
+                    }
+                ],
+                "replacements": []
+            },
+            "pak_file_name": "Splitscreen.pak",
+            "release_date": "2026-12-15T03:07:55",
+            "release_notes_markdown": "FEATURES\n- Added more player options: Health, Stamina, Health Regen\n- Added more Match options: KILLS TO WIN, ROUNDS TO WIN (free-for-all last one standing), MATCH TIME, RESPAWN TIME, GAME SPEED, GRAVITY, FRIENDLY FIRE, EVERYONE HEALTH\n- Added Match Weapon Options: FORCED CLASS, FORCED SUBCLASS, fists only, RANGED WEAPONS, THROWING, SPECIAL ITEMS, INFINITE AMMO\n- Added more NEXT MATCH options for convenience\n- Added option to instantly change class at very beginning of match (free suicide)\n\nFIXES\n- Fixed: TDM clock\n- Fixed: more reliable L3 THROW, move FOLLOW Thrown Weapon to game's original L3 + X\n- Fixed: with a LOOK SPEED other than 100 %, gamepad look speed could grow over time\n- Fixed: more reliable kill counter between splitscreen players in FFA\n\n",
+            "tag": "v0.6.5"
+        },
         {
             "hash": "7f4311cc3f5ee6dcfc7729eb4ca6515e421c581f2e73a9540a64e7039a3372751be3cf180d14c151477b9796ba4bf617d862bc420833f0d63d5447c80dd54dd9",
             "info": {
