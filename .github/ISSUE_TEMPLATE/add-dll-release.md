@@ -7,12 +7,11 @@ assignees: ''
 
 ---
 
-- Publish a GitHub release with a semantic version tag, such as `v1.0.0`.
-- Commit `plugin.json` at the repository root before tagging the release. Use the [plugin.json schema](https://github.com/Chiv2-Community/zero-infra-mod-registry/blob/v1/schemas/plugin.schema.json) for its structure and dependencies.
-- If you forget to create or update it for a particular release, upload the corrected file to that release's assets. The file in the release assets takes precedence over the file in the repo.
-- Attach your `.dll` file.
+- Commit [plugin.json](https://github.com/Chiv2-Community/zero-infra-mod-registry/blob/main/docs/plugin/README.md) at the repository root before tagging. A `plugin.json` release asset overrides that file.
+- Register dependencies first. Publish a public GitHub release with a semantic version tag, e.g. `v1.0.0`. If present, the metadata `version` must be `1.0.0` for that tag.
+- Attach the DLL. If the release has multiple DLLs, add a comma after the `release_tag` value and insert `"dll_file": "Example.dll"` before the closing brace. Replace `Example.dll` with the exact asset name, including capitalization.
 
-Replace `PLUGIN_NAME` in the title and `USERNAME/PLUGIN_REPO_NAME` below. Replace `PLUGIN_VERSION` in the title and JSON with the exact release tag. Leave `action` unchanged.
+Replace `PLUGIN_NAME` in the title and `USERNAME/PLUGIN_REPO_NAME` below. Replace `PLUGIN_VERSION` in the title and JSON with the exact release tag, including any `v`. Keep the code fences and `action`.
 
 ```json
 {
@@ -26,4 +25,4 @@ The registry creates a pull request for approval by a registry admin. Every DLL 
 
 DLLs run native code. Registry approval and hash checks do not make them safe.
 
-If the request fails, fix the reported error and reply "retry".
+If registration fails, fix the release or edit this issue, then comment here with just `retry`.
